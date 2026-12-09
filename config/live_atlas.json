@@ -1,0 +1,13 @@
+{
+  "bucket": "project-863ccb0d-0f9d-4556-819-adsp32030",
+  "prefix": "electricity-price/stream/live-atlas-v1",
+  "bronze_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/bronze/live-atlas-v1",
+  "input_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/bronze/live-atlas-v1/events",
+  "output_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/stream/live-atlas-v1",
+  "checkpoint": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/checkpoints/live-atlas-v1",
+  "dataset_id": "live-atlas-v1",
+  "database": "electricity_price_intelligence",
+  "stop_utc": "2026-12-12T06:00:00Z",
+  "secret_version": "projects/project-863ccb0d-0f9d-4556-819/secrets/epi-atlas-live-uri/versions/latest",
+  "gcs_connector": "/opt/epi/gcs-connector.jar"
+}
