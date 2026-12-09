@@ -1,0 +1,1865 @@
+{
+  "scope": "Selected original execution receipts, consolidated without changing their contents. Full archives remain private in GCS. No current-service uptime claim.",
+  "receipts": {
+    "cloud_run_20261208": {
+      "status": "passed",
+      "job_id": "epi-april-20261208-01",
+      "spark_version": "3.5.3",
+      "application_id": "application_1796772390798_0001",
+      "checks_passed": 36,
+      "elapsed_seconds": 209.674,
+      "started_utc": "2026-12-08T23:30:53.046761+00:00",
+      "completed_utc": "2026-12-08T23:34:22.210336+00:00",
+      "master": "yarn",
+      "execution": {
+        "spark_version": "3.5.3",
+        "master": "yarn",
+        "application_id": "application_1796772390798_0001",
+        "worker_hosts": [
+          "epi-april-20261208-w-0",
+          "epi-april-20261208-w-1"
+        ],
+        "worker_host_count": 2,
+        "probe_tasks": [
+          {
+            "host": "epi-april-20261208-w-0",
+            "partition": 0,
+            "records": 1
+          },
+          {
+            "host": "epi-april-20261208-w-1",
+            "partition": 1,
+            "records": 1
+          },
+          {
+            "host": "epi-april-20261208-w-0",
+            "partition": 2,
+            "records": 1
+          },
+          {
+            "host": "epi-april-20261208-w-1",
+            "partition": 3,
+            "records": 1
+          }
+        ],
+        "properties": {
+          "spark.executor.memory": "3g",
+          "spark.dynamicAllocation.enabled": "false",
+          "spark.executor.instances": "2",
+          "spark.executor.cores": "2"
+        },
+        "scope": "April pilot with a four-task barrier probe; not a big-data benchmark"
+      },
+      "metrics": {
+        "raw_component_rows": 1356660,
+        "overlap_removed": 360,
+        "fact_rows": 271260,
+        "dim_rows": 18291,
+        "eia_rows": 4343,
+        "panel_rows": 51840,
+        "panel_hours": 720,
+        "negative_count": 13052,
+        "spikes_ge_200": 96,
+        "negative_peak_hour": 15,
+        "negative_peak_hour_count": 1474,
+        "max_spread_usd_mwh": 1316.7430075,
+        "battery_nulls": 51840,
+        "max_component_residual_usd_mwh": 0.00015999999985893965,
+        "negative_rate": 0.2517746913580247
+      },
+      "tables": {
+        "fact_lmp_5min": {
+          "rows": 271260,
+          "bytes": 7976900,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/silver/fact_lmp_5min"
+        },
+        "dim_node": {
+          "rows": 18291,
+          "bytes": 438638,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/silver/dim_node"
+        },
+        "fact_eia_hourly": {
+          "rows": 4343,
+          "bytes": 208173,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/silver/fact_eia_hourly"
+        },
+        "mart_lmp_context": {
+          "rows": 51840,
+          "bytes": 4968985,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/gold/mart_lmp_context"
+        },
+        "negative_by_hour": {
+          "rows": 24,
+          "bytes": 1712,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/gold/negative_by_hour"
+        },
+        "interval_spread": {
+          "rows": 8640,
+          "bytes": 130187,
+          "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01/gold/interval_spread"
+        }
+      },
+      "output_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/april-cloud-20261208-01",
+      "cleanup": {
+        "checked_utc": "2026-12-09T00:14:49.470643+00:00",
+        "remaining_instances": [],
+        "remaining_disks": []
+      },
+      "archive_verification": {
+        "sha256": "b67624c541b41595ec702386a7828e7c13eb5c7209950d10e723c8d12554a128",
+        "verified_members": 38,
+        "bronze_files": 13,
+        "bronze_checksum_dry_run_copies": 0
+      }
+    },
+    "cloud_flows_20261208": {
+      "summary": {
+        "all_checks_passed": true,
+        "checks": [
+          {
+            "name": "history_spark_done",
+            "passed": true
+          },
+          {
+            "name": "live_spark_done",
+            "passed": true
+          },
+          {
+            "name": "history_collector_completed",
+            "passed": true
+          },
+          {
+            "name": "live_collector_completed",
+            "passed": true
+          },
+          {
+            "name": "historical_spark_checks",
+            "passed": true
+          },
+          {
+            "name": "historical_price_rows",
+            "passed": true
+          },
+          {
+            "name": "historical_53_windows",
+            "passed": true
+          },
+          {
+            "name": "historical_contiguous_windows",
+            "passed": true
+          },
+          {
+            "name": "historical_full_year_bounds",
+            "passed": true
+          },
+          {
+            "name": "historical_manifest_total",
+            "passed": true
+          },
+          {
+            "name": "historical_six_locations",
+            "passed": true
+          },
+          {
+            "name": "finished_live_session",
+            "passed": true
+          },
+          {
+            "name": "multiple_polls_after_stream_started",
+            "passed": true
+          },
+          {
+            "name": "advancing_source_event_time",
+            "passed": true
+          },
+          {
+            "name": "multiple_committed_microbatches",
+            "passed": true
+          },
+          {
+            "name": "advancing_sink_event_time",
+            "passed": true
+          },
+          {
+            "name": "overlapping_poll_duplicates_dropped",
+            "passed": true
+          }
+        ],
+        "verified_at_utc": "2026-12-09T01:01:06.469677+00:00",
+        "history_price_rows": 630720,
+        "history_source_component_rows": 3153600,
+        "historical_windows": 53,
+        "live_polls": 4,
+        "live_committed_batches": 4,
+        "live_silver_observations": 162,
+        "live_duplicate_rows_dropped": 414,
+        "live_query_ids": [
+          "aeb8f49a-abb4-4572-b73a-424928c871cb"
+        ],
+        "first_live_event": "2026-12-08T22:30:00Z",
+        "last_live_event": "2026-12-09T00:40:00Z",
+        "gold_tables": {
+          "01_monthly_risk": 72,
+          "02_hourly_negative": 1008,
+          "03_spatial_divergence": 100,
+          "04_spike_episodes": 117,
+          "05_hub_spreads": 365
+        },
+        "project": "project-863ccb0d-0f9d-4556-819",
+        "region": "us-central1",
+        "history_job": "epi-history-2025-01",
+        "live_job": "epi-live-20261208-01",
+        "history_run": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01",
+        "stream_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/stream/live-v1"
+      },
+      "history_validation": {
+        "status": "passed",
+        "application_id": "application_1796776277499_0002",
+        "spark_version": "3.5.3",
+        "started_utc": "2026-12-09T00:50:51.190830+00:00",
+        "checks": [
+          {
+            "name": "invalid_rows",
+            "actual": 0,
+            "expected": 0,
+            "passed": true
+          },
+          {
+            "name": "out_of_range_rows",
+            "actual": 0,
+            "expected": 0,
+            "passed": true
+          },
+          {
+            "name": "year_rows",
+            "actual": 630720,
+            "expected": 630720,
+            "passed": true
+          },
+          {
+            "name": "primary_key_count",
+            "actual": 630720,
+            "expected": 630720,
+            "passed": true
+          },
+          {
+            "name": "per_node_coverage",
+            "actual": {
+              "TH_SP15_GEN-APND": 105120,
+              "DLAP_SDGE-APND": 105120,
+              "TH_ZP26_GEN-APND": 105120,
+              "TH_NP15_GEN-APND": 105120,
+              "DLAP_PGAE-APND": 105120,
+              "DLAP_SCE-APND": 105120
+            },
+            "expected": {
+              "TH_NP15_GEN-APND": 105120,
+              "TH_SP15_GEN-APND": 105120,
+              "TH_ZP26_GEN-APND": 105120,
+              "DLAP_PGAE-APND": 105120,
+              "DLAP_SCE-APND": 105120,
+              "DLAP_SDGE-APND": 105120
+            },
+            "passed": true
+          },
+          {
+            "name": "silver_roundtrip",
+            "actual": 630720,
+            "expected": 630720,
+            "passed": true
+          },
+          {
+            "name": "01_monthly_risk_roundtrip",
+            "actual": 72,
+            "expected": 72,
+            "passed": true
+          },
+          {
+            "name": "02_hourly_negative_roundtrip",
+            "actual": 1008,
+            "expected": 1008,
+            "passed": true
+          },
+          {
+            "name": "03_spatial_divergence_roundtrip",
+            "actual": 100,
+            "expected": 100,
+            "passed": true
+          },
+          {
+            "name": "04_spike_episodes_roundtrip",
+            "actual": 117,
+            "expected": 117,
+            "passed": true
+          },
+          {
+            "name": "05_hub_spreads_roundtrip",
+            "actual": 365,
+            "expected": 365,
+            "passed": true
+          }
+        ],
+        "tables": {
+          "01_monthly_risk": {
+            "rows": 72,
+            "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01/gold/01_monthly_risk",
+            "sample": [
+              {
+                "node_id": "DLAP_PGAE-APND",
+                "month": "2025-01",
+                "intervals": 8928,
+                "mean_lmp": 49.541727293906796,
+                "price_quantiles": [
+                  19.75679,
+                  48.900185,
+                  76.73840299999998
+                ],
+                "negative_intervals": 125,
+                "spike_intervals": 16
+              },
+              {
+                "node_id": "DLAP_SCE-APND",
+                "month": "2025-01",
+                "intervals": 8928,
+                "mean_lmp": 44.46231811603941,
+                "price_quantiles": [
+                  -0.07690799999999984,
+                  46.831035,
+                  76.29266899999999
+                ],
+                "negative_intervals": 453,
+                "spike_intervals": 16
+              },
+              {
+                "node_id": "DLAP_SDGE-APND",
+                "month": "2025-01",
+                "intervals": 8928,
+                "mean_lmp": 49.314027787858436,
+                "price_quantiles": [
+                  3.2698245000000012,
+                  48.05325,
+                  88.3182605
+                ],
+                "negative_intervals": 355,
+                "spike_intervals": 49
+              },
+              {
+                "node_id": "TH_NP15_GEN-APND",
+                "month": "2025-01",
+                "intervals": 8928,
+                "mean_lmp": 48.68966339493727,
+                "price_quantiles": [
+                  20.8081905,
+                  47.60821,
+                  74.4372435
+                ],
+                "negative_intervals": 133,
+                "spike_intervals": 16
+              },
+              {
+                "node_id": "TH_SP15_GEN-APND",
+                "month": "2025-01",
+                "intervals": 8928,
+                "mean_lmp": 42.00434459117385,
+                "price_quantiles": [
+                  -1.9484064999999995,
+                  45.067855,
+                  73.85112249999999
+                ],
+                "negative_intervals": 511,
+                "spike_intervals": 16
+              }
+            ]
+          },
+          "02_hourly_negative": {
+            "rows": 1008,
+            "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01/gold/02_hourly_negative",
+            "sample": [
+              {
+                "node_id": "TH_ZP26_GEN-APND",
+                "hour_pacific": 9,
+                "day_of_week": 1,
+                "intervals": 624,
+                "negative_rate": 0.5064102564102564,
+                "mean_lmp": 3.3643541025641026,
+                "p95_lmp": 40.31059
+              },
+              {
+                "node_id": "DLAP_SCE-APND",
+                "hour_pacific": 9,
+                "day_of_week": 1,
+                "intervals": 624,
+                "negative_rate": 0.4983974358974359,
+                "mean_lmp": 2.91330764423077,
+                "p95_lmp": 36.23347950000001
+              },
+              {
+                "node_id": "TH_SP15_GEN-APND",
+                "hour_pacific": 13,
+                "day_of_week": 1,
+                "intervals": 624,
+                "negative_rate": 0.483974358974359,
+                "mean_lmp": 1.5093179967948724,
+                "p95_lmp": 38.437780000000004
+              },
+              {
+                "node_id": "DLAP_SCE-APND",
+                "hour_pacific": 13,
+                "day_of_week": 1,
+                "intervals": 624,
+                "negative_rate": 0.4823717948717949,
+                "mean_lmp": 2.509036346153846,
+                "p95_lmp": 40.6012605
+              },
+              {
+                "node_id": "TH_SP15_GEN-APND",
+                "hour_pacific": 14,
+                "day_of_week": 7,
+                "intervals": 624,
+                "negative_rate": 0.4823717948717949,
+                "mean_lmp": 0.2251095833333341,
+                "p95_lmp": 49.9226255
+              }
+            ]
+          },
+          "03_spatial_divergence": {
+            "rows": 100,
+            "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01/gold/03_spatial_divergence",
+            "sample": [
+              {
+                "interval_start_utc": "2025-04-25T17:15:00Z",
+                "locations": 6,
+                "max_minus_min": 1330.70619,
+                "p95_minus_p05": 1316.7430075,
+                "congestion_range": 1311.44784
+              },
+              {
+                "interval_start_utc": "2025-04-25T17:20:00Z",
+                "locations": 6,
+                "max_minus_min": 1328.94384,
+                "p95_minus_p05": 1314.998355,
+                "congestion_range": 1309.7139
+              },
+              {
+                "interval_start_utc": "2025-04-25T17:25:00Z",
+                "locations": 6,
+                "max_minus_min": 1296.10038,
+                "p95_minus_p05": 1282.50099,
+                "congestion_range": 1277.3406
+              },
+              {
+                "interval_start_utc": "2025-04-25T17:30:00Z",
+                "locations": 6,
+                "max_minus_min": 1282.67395,
+                "p95_minus_p05": 1267.85618,
+                "congestion_range": 1269.26367
+              },
+              {
+                "interval_start_utc": "2025-04-25T17:35:00Z",
+                "locations": 6,
+                "max_minus_min": 1258.6702200000002,
+                "p95_minus_p05": 1245.497325,
+                "congestion_range": 1245.47345
+              }
+            ]
+          },
+          "04_spike_episodes": {
+            "rows": 117,
+            "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01/gold/04_spike_episodes",
+            "sample": [
+              {
+                "node_id": "TH_ZP26_GEN-APND",
+                "episode": 10,
+                "start_utc": "2025-04-25T17:05:00Z",
+                "end_utc": "2025-04-25T18:00:00Z",
+                "duration_minutes": 55,
+                "peak_lmp": 1315.0262,
+                "mean_lmp": 903.0551,
+                "mean_congestion": 455.34354
+              },
+              {
+                "node_id": "DLAP_PGAE-APND",
+                "episode": 11,
+                "start_utc": "2025-04-25T17:05:00Z",
+                "end_utc": "2025-04-25T18:00:00Z",
+                "duration_minutes": 55,
+                "peak_lmp": 1279.6565,
+                "mean_lmp": 877.7510327272728,
+                "mean_congestion": 392.61427000000003
+              },
+              {
+                "node_id": "TH_NP15_GEN-APND",
+                "episode": 12,
+                "start_utc": "2025-04-25T17:05:00Z",
+                "end_utc": "2025-04-25T18:00:00Z",
+                "duration_minutes": 55,
+                "peak_lmp": 1240.4556,
+                "mean_lmp": 845.9451963636365,
+                "mean_congestion": 377.4741709090909
+              },
+              {
+                "node_id": "DLAP_PGAE-APND",
+                "episode": 6,
+                "start_utc": "2025-03-14T15:35:00Z",
+                "end_utc": "2025-03-14T16:25:00Z",
+                "duration_minutes": 50,
+                "peak_lmp": 1156.1952,
+                "mean_lmp": 857.517999,
+                "mean_congestion": 33.322193999999996
+              },
+              {
+                "node_id": "DLAP_PGAE-APND",
+                "episode": 8,
+                "start_utc": "2025-04-02T13:30:00Z",
+                "end_utc": "2025-04-02T14:10:00Z",
+                "duration_minutes": 40,
+                "peak_lmp": 1112.2606,
+                "mean_lmp": 1001.3338475,
+                "mean_congestion": -0.29437625
+              }
+            ]
+          },
+          "05_hub_spreads": {
+            "rows": 365,
+            "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01/gold/05_hub_spreads",
+            "sample": [
+              {
+                "operating_date_pacific": "2025-04-25",
+                "paired_intervals": 288,
+                "mean_spread": 56.10801020833333,
+                "max_absolute_spread": 1256.13559,
+                "mean_energy_spread": 0.0,
+                "mean_congestion_spread": 53.07937743055555,
+                "mean_loss_spread": 3.028632291666666,
+                "mean_ghg_spread": 0.0
+              },
+              {
+                "operating_date_pacific": "2025-08-06",
+                "paired_intervals": 288,
+                "mean_spread": -21.651647638888885,
+                "max_absolute_spread": 990.5193800000001,
+                "mean_energy_spread": 0.0,
+                "mean_congestion_spread": -21.045943680555556,
+                "mean_loss_spread": -0.6057041666666666,
+                "mean_ghg_spread": 0.0
+              },
+              {
+                "operating_date_pacific": "2025-10-13",
+                "paired_intervals": 288,
+                "mean_spread": 29.911819409722213,
+                "max_absolute_spread": 953.28116,
+                "mean_energy_spread": 0.0,
+                "mean_congestion_spread": 26.978128472222238,
+                "mean_loss_spread": 2.933691215277778,
+                "mean_ghg_spread": 0.0
+              },
+              {
+                "operating_date_pacific": "2025-08-20",
+                "paired_intervals": 288,
+                "mean_spread": -10.680062291666673,
+                "max_absolute_spread": 573.56866,
+                "mean_energy_spread": 0.0,
+                "mean_congestion_spread": -10.802116493055557,
+                "mean_loss_spread": 0.12205482638888886,
+                "mean_ghg_spread": 0.0
+              },
+              {
+                "operating_date_pacific": "2025-06-16",
+                "paired_intervals": 288,
+                "mean_spread": -4.452575972222224,
+                "max_absolute_spread": 464.35533000000004,
+                "mean_energy_spread": 0.0,
+                "mean_congestion_spread": -5.338964097222223,
+                "mean_loss_spread": 0.8863879166666665,
+                "mean_ghg_spread": 0.0
+              }
+            ]
+          }
+        },
+        "source_observations": 630720,
+        "price_rows": 630720,
+        "period": {
+          "start_utc": "2025-01-01T08:00:00+00:00",
+          "end_utc_exclusive": "2026-01-01T08:00:00+00:00"
+        },
+        "scope": "Six California aggregate locations, not all physical nodes",
+        "all_checks_passed": true,
+        "completed_utc": "2026-12-09T00:59:56.777151+00:00"
+      },
+      "checkpoint_recovery": {
+        "all_checks_passed": true,
+        "checks": {
+          "committed_batches_unchanged": true,
+          "same_query_identity": true,
+          "new_query_run": true,
+          "finished_recovery_session": true
+        },
+        "query_ids": [
+          "aeb8f49a-abb4-4572-b73a-424928c871cb"
+        ],
+        "run_ids": [
+          "0327d999-38ed-44a1-852e-99f1c82ce617",
+          "7c42dbc3-fa35-44c8-9f01-6a406bdef16e"
+        ],
+        "committed_batches": 4
+      },
+      "live_batches": [
+        {
+          "batch_id": 0,
+          "status": "committed",
+          "input_rows_after_stateful_dedup": 144,
+          "table_rows": {
+            "silver": 144,
+            "gold_alerts": 0,
+            "gold_interval_snapshots": 24
+          },
+          "completed_utc": "2026-12-09T00:35:21.499696+00:00",
+          "min_event_time": "2026-12-08T22:30:00Z",
+          "max_event_time": "2026-12-09T00:25:00Z"
+        },
+        {
+          "batch_id": 2,
+          "status": "committed",
+          "input_rows_after_stateful_dedup": 6,
+          "table_rows": {
+            "silver": 6,
+            "gold_alerts": 0,
+            "gold_interval_snapshots": 1
+          },
+          "completed_utc": "2026-12-09T00:39:20.673512+00:00",
+          "min_event_time": "2026-12-09T00:30:00Z",
+          "max_event_time": "2026-12-09T00:30:00Z"
+        },
+        {
+          "batch_id": 4,
+          "status": "committed",
+          "input_rows_after_stateful_dedup": 6,
+          "table_rows": {
+            "silver": 6,
+            "gold_alerts": 0,
+            "gold_interval_snapshots": 1
+          },
+          "completed_utc": "2026-12-09T00:44:19.458519+00:00",
+          "min_event_time": "2026-12-09T00:35:00Z",
+          "max_event_time": "2026-12-09T00:35:00Z"
+        },
+        {
+          "batch_id": 6,
+          "status": "committed",
+          "input_rows_after_stateful_dedup": 6,
+          "table_rows": {
+            "silver": 6,
+            "gold_alerts": 0,
+            "gold_interval_snapshots": 1
+          },
+          "completed_utc": "2026-12-09T00:49:21.575514+00:00",
+          "min_event_time": "2026-12-09T00:40:00Z",
+          "max_event_time": "2026-12-09T00:40:00Z"
+        }
+      ],
+      "live_polls": [
+        {
+          "end_utc_exclusive": "2026-12-09T00:30:00+00:00",
+          "event_key": "events/six-aggregates-20261208T2230-20261209T0030-0f211ec7d456d9e6afd2012ae0c83eca21ee73598df47cb6cf9ff0d73604c8e0.json",
+          "max_event_time": "2026-12-09T00:25:00+00:00",
+          "mode": "live",
+          "new_event_object": true,
+          "nodes": 6,
+          "observations": 144,
+          "observed_at_utc": "2026-12-09T00:33:33.330304+00:00",
+          "raw_key": "raw/six-aggregates-20261208T2230-20261209T0030/d2fd1dfb52608e12d40810354d9c15ffffbe1540d62b0402633f3513a4804fc6.zip",
+          "raw_sha256": "d2fd1dfb52608e12d40810354d9c15ffffbe1540d62b0402633f3513a4804fc6",
+          "source_lag_seconds": 213.330304,
+          "source_rows": 720,
+          "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20261208T22%3A30-0000&enddatetime=20261209T00%3A30-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+          "start_utc": "2026-12-08T22:30:00+00:00",
+          "status": "published",
+          "window": "six-aggregates-20261208T2230-20261209T0030"
+        },
+        {
+          "end_utc_exclusive": "2026-12-09T00:35:00+00:00",
+          "event_key": "events/six-aggregates-20261208T2235-20261209T0035-aaabca912c79bd5ac0ac12f85f105be6dcd57a84aba24652442aaa5cfe17412f.json",
+          "max_event_time": "2026-12-09T00:30:00+00:00",
+          "mode": "live",
+          "new_event_object": true,
+          "nodes": 6,
+          "observations": 144,
+          "observed_at_utc": "2026-12-09T00:38:33.330463+00:00",
+          "raw_key": "raw/six-aggregates-20261208T2235-20261209T0035/3f570767a109a2921dbf7f015c3bb49e972ec7903711704b3b3603a593f14575.zip",
+          "raw_sha256": "3f570767a109a2921dbf7f015c3bb49e972ec7903711704b3b3603a593f14575",
+          "source_lag_seconds": 213.330463,
+          "source_rows": 720,
+          "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20261208T22%3A35-0000&enddatetime=20261209T00%3A35-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+          "start_utc": "2026-12-08T22:35:00+00:00",
+          "status": "published",
+          "window": "six-aggregates-20261208T2235-20261209T0035"
+        },
+        {
+          "end_utc_exclusive": "2026-12-09T00:40:00+00:00",
+          "event_key": "events/six-aggregates-20261208T2240-20261209T0040-4680b7dacf236da6adbbfa8a8d335b5163be8b8e607fced41c53c58823320b86.json",
+          "max_event_time": "2026-12-09T00:35:00+00:00",
+          "mode": "live",
+          "new_event_object": true,
+          "nodes": 6,
+          "observations": 144,
+          "observed_at_utc": "2026-12-09T00:43:33.330530+00:00",
+          "raw_key": "raw/six-aggregates-20261208T2240-20261209T0040/8baa186acfbbaa6492193ddf76655bd9353d03a396232cea265b1e0c5506b047.zip",
+          "raw_sha256": "8baa186acfbbaa6492193ddf76655bd9353d03a396232cea265b1e0c5506b047",
+          "source_lag_seconds": 213.33053,
+          "source_rows": 720,
+          "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20261208T22%3A40-0000&enddatetime=20261209T00%3A40-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+          "start_utc": "2026-12-08T22:40:00+00:00",
+          "status": "published",
+          "window": "six-aggregates-20261208T2240-20261209T0040"
+        },
+        {
+          "end_utc_exclusive": "2026-12-09T00:45:00+00:00",
+          "event_key": "events/six-aggregates-20261208T2245-20261209T0045-e58451d643e92d1cc479a2671e5afd48705f1d1b191ff909ce132adb8d8ab494.json",
+          "max_event_time": "2026-12-09T00:40:00+00:00",
+          "mode": "live",
+          "new_event_object": true,
+          "nodes": 6,
+          "observations": 144,
+          "observed_at_utc": "2026-12-09T00:48:33.330731+00:00",
+          "raw_key": "raw/six-aggregates-20261208T2245-20261209T0045/55235765b1d82212318f6d0fa3556add5d0278764561f2a41346561629916d00.zip",
+          "raw_sha256": "55235765b1d82212318f6d0fa3556add5d0278764561f2a41346561629916d00",
+          "source_lag_seconds": 213.330731,
+          "source_rows": 720,
+          "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20261208T22%3A45-0000&enddatetime=20261209T00%3A45-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+          "start_utc": "2026-12-08T22:45:00+00:00",
+          "status": "published",
+          "window": "six-aggregates-20261208T2245-20261209T0045"
+        }
+      ],
+      "deployed_code_hashes": {
+        "jobs/batch_pipeline.py": "f61d9391da2ff23ad275a17aad375b830f824ccb326031f71584944ef13f547b",
+        "jobs/history_prices.py": "4d81d504e741173a91121c4b34fb20bf3e101f088162f3420f12ff5167a3398b",
+        "jobs/price_common.py": "77023c19dd07c1db171eb95153de1a4f24206e5cbc2346bf129383f8ced29a32",
+        "jobs/stream_prices.py": "d13bfbdc16e0e44189e172a0f9170bab8544686bde6db20bb1584c6f3c8c9abe",
+        "tests/test_ingestion_stream.py": "d7a4357e54da912ff989c55ac2ce7a814ff8460b474b1457e278959f8f92fe61",
+        "sql/04_spike_episodes.sql": "40bb2c03d7ed7d91354b313dae065ed21684bcbef3b1fd218250f83c280596f7",
+        "sql/01_monthly_risk.sql": "ee64610c811d20487f6e9cc02792f96f619339346d56846a9448e55be19eb57d",
+        "sql/02_hourly_negative.sql": "0269c22a3243acd26f9180095ebccaf0d27f1ee658c59cfd412390d60eba1609",
+        "sql/05_hub_spreads.sql": "0dfdd96410861e121df626536503ced7ced196bb817cca3f58f5e02cc79614c0",
+        "sql/03_spatial_divergence.sql": "ac534e7121da50ddc7461fd2958728a21e861d87e982dc4d60f86d87a1a73b97"
+      },
+      "jobs": {
+        "history_job": {
+          "reference": {
+            "jobId": "epi-history-2025-01",
+            "projectId": "project-863ccb0d-0f9d-4556-819"
+          },
+          "status": {
+            "state": "DONE",
+            "stateStartTime": "2026-12-09T01:00:29.722585Z"
+          },
+          "statusHistory": [
+            {
+              "state": "PENDING",
+              "stateStartTime": "2026-12-09T00:50:24.875589Z"
+            },
+            {
+              "state": "SETUP_DONE",
+              "stateStartTime": "2026-12-09T00:50:25.002668Z"
+            },
+            {
+              "details": "Agent reported job success",
+              "state": "RUNNING",
+              "stateStartTime": "2026-12-09T00:50:25.387462Z"
+            }
+          ],
+          "yarnApplications": [
+            {
+              "memoryMbSeconds": "3359597",
+              "name": "ElectricityPriceIntelligence-Batch",
+              "progress": 1.0,
+              "state": "FINISHED",
+              "trackingUrl": "http://epi-flows-20261208-m.us-central1-f.c.project-863ccb0d-0f9d-4556-819.internal.:8088/proxy/application_1796776277499_0002/",
+              "vcoreSeconds": "1944"
+            }
+          ]
+        },
+        "live_job": {
+          "reference": {
+            "jobId": "epi-live-20261208-01",
+            "projectId": "project-863ccb0d-0f9d-4556-819"
+          },
+          "status": {
+            "state": "DONE",
+            "stateStartTime": "2026-12-09T00:51:52.763727Z"
+          },
+          "statusHistory": [
+            {
+              "state": "PENDING",
+              "stateStartTime": "2026-12-09T00:33:38.885694Z"
+            },
+            {
+              "state": "SETUP_DONE",
+              "stateStartTime": "2026-12-09T00:33:39.016528Z"
+            },
+            {
+              "details": "Agent reported job success",
+              "state": "RUNNING",
+              "stateStartTime": "2026-12-09T00:33:39.366084Z"
+            }
+          ],
+          "yarnApplications": [
+            {
+              "memoryMbSeconds": "7369673",
+              "name": "ElectricityPriceIntelligence-Batch",
+              "progress": 1.0,
+              "state": "FINISHED",
+              "trackingUrl": "http://epi-flows-20261208-m.us-central1-f.c.project-863ccb0d-0f9d-4556-819.internal.:8088/proxy/application_1796776277499_0001/",
+              "vcoreSeconds": "4264"
+            }
+          ]
+        },
+        "recovery_job": {
+          "reference": {
+            "jobId": "epi-live-20261208-resume-01",
+            "projectId": "project-863ccb0d-0f9d-4556-819"
+          },
+          "status": {
+            "state": "DONE",
+            "stateStartTime": "2026-12-09T01:02:18.588621Z"
+          },
+          "statusHistory": [
+            {
+              "state": "PENDING",
+              "stateStartTime": "2026-12-09T01:01:26.945470Z"
+            },
+            {
+              "state": "SETUP_DONE",
+              "stateStartTime": "2026-12-09T01:01:27.049733Z"
+            },
+            {
+              "details": "Agent reported job success",
+              "state": "RUNNING",
+              "stateStartTime": "2026-12-09T01:01:27.347665Z"
+            }
+          ],
+          "yarnApplications": [
+            {
+              "memoryMbSeconds": "171765",
+              "name": "ElectricityPriceIntelligence-Batch",
+              "progress": 1.0,
+              "state": "FINISHED",
+              "trackingUrl": "http://epi-flows-20261208-m.us-central1-f.c.project-863ccb0d-0f9d-4556-819.internal.:8088/proxy/application_1796776277499_0003/",
+              "vcoreSeconds": "98"
+            }
+          ]
+        }
+      }
+    },
+    "notebook_eda_cloud_20261208": {
+      "status": "passed",
+      "project": "project-863ccb0d-0f9d-4556-819",
+      "region": "us-central1",
+      "job_id": "epi-eda-20261208-02",
+      "job_status": {
+        "state": "DONE",
+        "stateStartTime": "2026-12-09T01:53:22.346593Z"
+      },
+      "yarn_applications": [
+        {
+          "memoryMbSeconds": "1736259",
+          "name": "CAISO-Core-EDA",
+          "progress": 1.0,
+          "state": "FINISHED",
+          "trackingUrl": "http://epi-eda-20261208-m.us-central1-f.c.project-863ccb0d-0f9d-4556-819.internal.:8088/proxy/application_1796780538778_0001/",
+          "vcoreSeconds": "1004"
+        }
+      ],
+      "execution_report": {
+        "status": "passed",
+        "started_utc": "2026-12-09T01:48:25.524783+00:00",
+        "completed_utc": "2026-12-09T01:52:53.220827+00:00",
+        "notebook_source_sha256": "d4a23dddfdb53d91365d38d071d47bebbbe6841fa9ea4cfb862183ac9876062c",
+        "validation_scope": "full-year",
+        "code_cells_executed": 11,
+        "inline_chart_outputs": 8,
+        "png_files": 8,
+        "pdf_files": 8,
+        "quality": {
+          "canonical_rows": 630720,
+          "expected_rows": 630720,
+          "duplicate_primary_keys": 0,
+          "invalid_rows": 0,
+          "rows_outside_selected_year_or_null_date": 0,
+          "complete_node_months": 72,
+          "passed": true
+        },
+        "manifest": {
+          "input": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01",
+          "year": 2025,
+          "event_date": "2025-04-25",
+          "spark_version": "3.5.3",
+          "application_id": "application_1796780538778_0001",
+          "spark_master": "yarn",
+          "strict_coverage": true,
+          "quality_checks": {
+            "canonical_rows": 630720,
+            "expected_rows": 630720,
+            "duplicate_primary_keys": 0,
+            "invalid_rows": 0,
+            "rows_outside_selected_year_or_null_date": 0,
+            "complete_node_months": 72,
+            "passed": true
+          },
+          "timezone": "America/Los_Angeles",
+          "price_unit": "USD/MWh",
+          "histogram_observations": 630720,
+          "quantile_observations": 630720,
+          "sampling_used": false,
+          "files": [
+            "00_coverage.csv",
+            "00_coverage.pdf",
+            "00_coverage.png",
+            "00_observed_coverage.csv",
+            "01_monthly_risk.csv",
+            "01_monthly_risk.pdf",
+            "01_monthly_risk.png",
+            "02_negative_hours.csv",
+            "02_negative_hours.pdf",
+            "02_negative_hours.png",
+            "03_daily_spreads.csv",
+            "03_daily_spreads.pdf",
+            "03_daily_spreads.png",
+            "04_event_detail.pdf",
+            "04_event_detail.png",
+            "04_event_prices.csv",
+            "05_episode_counts.csv",
+            "05_episodes.csv",
+            "05_spike_episodes.pdf",
+            "05_spike_episodes.png",
+            "06_full_price_histogram.csv",
+            "06_full_price_histogram.pdf",
+            "06_full_price_histogram.png",
+            "07_full_price_quantiles.csv",
+            "07_full_price_quantiles.pdf",
+            "07_full_price_quantiles.png",
+            "07_quantile_table.csv",
+            "quality_checks.json"
+          ]
+        },
+        "files": {
+          "00_coverage.csv": {
+            "bytes": 2496,
+            "sha256": "a62bbfe42d93162795a82cd608c5d1c882286348c59e49276942c99918c1707f"
+          },
+          "00_coverage.pdf": {
+            "bytes": 27912,
+            "sha256": "49d91fff4a94d7078dbac35cca83c8d69c892300b842fab47cb5efe0b4250309"
+          },
+          "00_coverage.png": {
+            "bytes": 66206,
+            "sha256": "c236e7564baa7ca531d737ebcbb745fd851cbde8e982c09877e20eb19ff17b73"
+          },
+          "00_observed_coverage.csv": {
+            "bytes": 1682,
+            "sha256": "3d8fc282c07ea11e140562c3c816c3d077e5c88ff46b533baee9dfc5c428893c"
+          },
+          "01_monthly_risk.csv": {
+            "bytes": 3886,
+            "sha256": "74b1e46cb887bf5eb3c5a7c5c26dddcff0095af65ddb60799e3fc9ab0e0f84c4"
+          },
+          "01_monthly_risk.pdf": {
+            "bytes": 39688,
+            "sha256": "37f7fcc4004ae8e00a91ee6c10495878d393d4f586c6c0ce70c8c76daf9cc0cf"
+          },
+          "01_monthly_risk.png": {
+            "bytes": 85198,
+            "sha256": "cfd0b39a690a7cf76f541ae0702cb8d13a124d75da828f7c4b38334d0ce63ee2"
+          },
+          "02_negative_hours.csv": {
+            "bytes": 59502,
+            "sha256": "add4b48cd2ad932f8a84713198934ff0c130a44f110996fec33a2e5fd358fba1"
+          },
+          "02_negative_hours.pdf": {
+            "bytes": 46203,
+            "sha256": "00882232cd6321a81910d768dbdedf6e92a20db844c76f849c10799dc88f9419"
+          },
+          "02_negative_hours.png": {
+            "bytes": 109293,
+            "sha256": "29dca6433cb0a90f838045a4568007b649f098019b678a6e078dbeb5ad33478d"
+          },
+          "03_daily_spreads.csv": {
+            "bytes": 33751,
+            "sha256": "818a3c276d65c3e53686597fb99813c2f1e48c8401fb5896b5a55c6df8f687fb"
+          },
+          "03_daily_spreads.pdf": {
+            "bytes": 33906,
+            "sha256": "57ae58918d44847d7dc313677c81b020aa0d655fffb3bb0a4ba78620c4247efc"
+          },
+          "03_daily_spreads.png": {
+            "bytes": 203092,
+            "sha256": "98faa02525414a16dbcc9174a9ef2ab02f60b7f71e7c55a02588a624bc6ce676"
+          },
+          "04_event_detail.pdf": {
+            "bytes": 40356,
+            "sha256": "84c4b32f2925431d242151ecac15e327f887de5d58a8de4a042990eed6aa4f5a"
+          },
+          "04_event_detail.png": {
+            "bytes": 185539,
+            "sha256": "df31b1e7b92bc15841648130f4b8ba4716db3f10e722a1b1258379d675c68623"
+          },
+          "04_event_prices.csv": {
+            "bytes": 128811,
+            "sha256": "1f34ad7a51368eec434821e529aa2fcbf463b2e4de998b12f59d17203a7a6100"
+          },
+          "05_episode_counts.csv": {
+            "bytes": 721,
+            "sha256": "021330f97dc7b1ed7e9af93f102e4c89946d86704e8776ec0804644883d6f92b"
+          },
+          "05_episodes.csv": {
+            "bytes": 5792,
+            "sha256": "5ad05d80ddb07998ad719dea9ad4fdf251e5eb03307b2cffc2b45a9e350ebdf8"
+          },
+          "05_spike_episodes.pdf": {
+            "bytes": 31409,
+            "sha256": "d535b511d41d9df94078523de20bf5b53ccacae8dd1d2d8f88b7b0c36ad93a20"
+          },
+          "05_spike_episodes.png": {
+            "bytes": 125383,
+            "sha256": "448ab74423c2fc63945408fb6187be4d10a9b7748669ead585a5d724f8567468"
+          },
+          "06_full_price_histogram.csv": {
+            "bytes": 10232,
+            "sha256": "ae1bf53c496b5eabdc5329f677c4f6481601519d745a695889824c8f32407c6a"
+          },
+          "06_full_price_histogram.pdf": {
+            "bytes": 46516,
+            "sha256": "4edd55151da965bcfa81babfdcab916f03d0875c2a2aa23082a6e3da2c994c6b"
+          },
+          "06_full_price_histogram.png": {
+            "bytes": 113745,
+            "sha256": "be23fad7408f55e27722bafbcfef8274aab58bafec4fa39ad46224ebc2db6c1e"
+          },
+          "07_full_price_quantiles.csv": {
+            "bytes": 964,
+            "sha256": "7f0bf02d71882b82cfeed1b0b475b5b172a8bf8e399dd843d2d2a5cddce69255"
+          },
+          "07_full_price_quantiles.pdf": {
+            "bytes": 27757,
+            "sha256": "03eacd23b4ba404bb9c600b0e4d4f88fda02c9da5524e63c5fc67ca14f56aad3"
+          },
+          "07_full_price_quantiles.png": {
+            "bytes": 69758,
+            "sha256": "a3f9e0246b4a22e92d720369238c67ee5046ec18ed254bf66c4c3b23e429eabe"
+          },
+          "07_quantile_table.csv": {
+            "bytes": 930,
+            "sha256": "499a7c7649e561405c6ba7d1feae14bcab5110cfa09859b94ca2111be65a9fa7"
+          },
+          "executed_notebook.html": {
+            "bytes": 16859850,
+            "sha256": "64ce8aef94c96027e98e4a956a78db29857e20a38f8291e9829776921f73516e"
+          },
+          "executed_notebook.ipynb": {
+            "bytes": 16472848,
+            "sha256": "d1893d854eeedbf9dcc6ea0ff38be954060a8daaa41998a09410e1d3c354ef0e"
+          },
+          "manifest.json": {
+            "bytes": 1513,
+            "sha256": "13c7d9c4b91bce935de6bcc5a4d3ca41795429f582db318e82d299a27bc79b8a"
+          },
+          "quality_checks.json": {
+            "bytes": 205,
+            "sha256": "8f0ca4dbd77a365097d47c12079a640f7963f856454c3bf068ea310a0c2bb7c1"
+          }
+        }
+      },
+      "cloud_success": {
+        "cloud_output_root": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/eda/20261208-02",
+        "bundle_sha256": "5f2eb0e4f2d78457331a0973771c7213894bce3991d95a515dfee0db4e07c41d",
+        "cloud_readback_verified": true,
+        "status": "passed",
+        "application_id": "application_1796780538778_0001",
+        "quality": {
+          "canonical_rows": 630720,
+          "expected_rows": 630720,
+          "duplicate_primary_keys": 0,
+          "invalid_rows": 0,
+          "rows_outside_selected_year_or_null_date": 0,
+          "complete_node_months": 72,
+          "passed": true
+        },
+        "notebook_source_sha256": "d4a23dddfdb53d91365d38d071d47bebbbe6841fa9ea4cfb862183ac9876062c",
+        "completed_utc": "2026-12-09T01:52:59.395705+00:00"
+      },
+      "local_restore": {
+        "bundle_sha256": "5f2eb0e4f2d78457331a0973771c7213894bce3991d95a515dfee0db4e07c41d",
+        "verified_file_hashes": 31,
+        "verified": true
+      },
+      "cleanup": {
+        "checked_utc": "2026-12-09T01:56:18.213713+00:00",
+        "operation_done": true,
+        "remaining_vms": 0,
+        "remaining_disks": 0,
+        "operation": "projects/project-863ccb0d-0f9d-4556-819/regions/us-central1/operations/8aeba51d-e8a8-3e8b-bd1b-10115e0b7065",
+        "operation_status": {
+          "innerState": "DONE",
+          "state": "DONE",
+          "stateStartTime": "2026-12-09T01:55:45.617016Z"
+        }
+      },
+      "initial_failed_attempt": {
+        "job_id": "epi-eda-20261208-01",
+        "reason": "Dataproc already owns /tmp/<job-id>; unique notebook work-dir fixed the collision before data computation."
+      },
+      "scope": "Calendar 2025 at six aggregate hubs/DLAPs; not all CAISO market nodes."
+    },
+    "duckdb_verification_20261208": {
+      "verification": {
+        "status": "passed",
+        "started_utc": "2026-12-09T03:45:45.158491+00:00",
+        "duckdb_version": "1.4.3",
+        "python_version": "3.12.3",
+        "execution_environment": "gcp-cloud-shell",
+        "source_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01",
+        "year": 2025,
+        "scope": "Six aggregate locations; independent analytics over shared Spark Silver snapshot.",
+        "tolerance": {
+          "absolute": 1e-08,
+          "relative": 1e-10,
+          "counts_keys_dates": "exact"
+        },
+        "checks": [
+          {
+            "name": "01_monthly_risk",
+            "passed": true,
+            "duckdb_rows": 72,
+            "spark_rows": 72,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 360,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.2789769243681803e-13,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "02_hourly_negative",
+            "passed": true,
+            "duckdb_rows": 1008,
+            "spark_rows": 1008,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 4032,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 5.684341886080802e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "03_spatial_divergence",
+            "passed": true,
+            "duckdb_rows": 100,
+            "spark_rows": 100,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 400,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": [],
+            "all_intervals_computed": 105120,
+            "top100_cutoff": 201.83126,
+            "missing_strictly_above_cutoff": 0,
+            "note": "All reference keys checked; ties at cutoff may be selected in any order."
+          },
+          {
+            "name": "04_spike_episodes",
+            "passed": true,
+            "duckdb_rows": 117,
+            "spark_rows": 117,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 702,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "05_hub_spreads",
+            "passed": true,
+            "duckdb_rows": 365,
+            "spark_rows": 365,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 2555,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.4210854715202004e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "06_price_quantiles",
+            "passed": true,
+            "duckdb_rows": 6,
+            "spark_rows": 6,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 60,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "07_month_hour_negative",
+            "passed": true,
+            "duckdb_rows": 1728,
+            "spark_rows": 1728,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 3456,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.4210854715202004e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          }
+        ],
+        "timings_seconds": {
+          "01_monthly_risk": 0.929104,
+          "02_hourly_negative": 0.908842,
+          "03_spatial_divergence": 1.077964,
+          "04_spike_episodes": 0.561741,
+          "05_hub_spreads": 1.269658,
+          "06_price_quantiles": 0.575985,
+          "07_month_hour_negative": 0.86954
+        },
+        "source_hashes": {
+          "01_monthly_risk.sql": "2dbb59aa1a9dafda8fc6e204f4b9fdf190e9007aa33524c221593850bc2abb89",
+          "02_hourly_negative.sql": "7faed08ad0e1a06634beb2772ab59c98004a61d2483778831b8691896c884dbf",
+          "03_spatial_divergence.sql": "c4ca421ecca2c02be5cfec070cf9b2e1160f5b096131d6d6b0550234ac04b2bd",
+          "04_spike_episodes.sql": "72a4a71484ecdc334745512643707f346f5ef83e988c4f58e394065059afecbe",
+          "05_hub_spreads.sql": "0fce05345fffc8590c9c14a90eb5744aacc9e238da3e95749157696f73d9689f",
+          "06_price_quantiles.sql": "621b82e32bb866669999825dd375574523af7b21a60a0823bceaffe830b5eec4",
+          "07_month_hour_negative.sql": "9c87582c8a36f29c921b18620d089a26a06b514f94b8d312f1770d9f8e4ec414"
+        },
+        "runner_sha256": "909f11c83d5549c20d91b1482f8bf73d81568a38fc8f9a3fc5461e5fdd168856",
+        "spark_baseline": {
+          "history_application_id": "application_1796776277499_0002",
+          "eda_application_id": "application_1796780538778_0001",
+          "spark_version": "3.5.3"
+        },
+        "input_files": 2953,
+        "input_bytes": 82970903,
+        "quality": {
+          "rows": 630720,
+          "expected_rows": 630720,
+          "duplicate_primary_keys": 0,
+          "invalid_rows": 0,
+          "out_of_year_rows": 0,
+          "calendar_mismatches": 0,
+          "per_node_counts": {
+            "DLAP_SCE-APND": 105120,
+            "TH_SP15_GEN-APND": 105120,
+            "TH_ZP26_GEN-APND": 105120,
+            "DLAP_PGAE-APND": 105120,
+            "DLAP_SDGE-APND": 105120,
+            "TH_NP15_GEN-APND": 105120
+          },
+          "passed": true
+        },
+        "key_metrics": [
+          {
+            "metric": "SP15 April negative share (%)",
+            "duckdb": 33.136574074074076,
+            "spark": 33.136574074074076,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15-SP15 April 25 max absolute spread (USD/MWh)",
+            "duckdb": 1256.13559,
+            "spark": 1256.13559,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15-SP15 April 25 mean spread (USD/MWh)",
+            "duckdb": 56.10801020833334,
+            "spark": 56.10801020833333,
+            "absolute_difference": 7.105427357601002e-15,
+            "passed": true
+          },
+          {
+            "metric": "Largest six-location spread (USD/MWh)",
+            "duckdb": 1330.70619,
+            "spark": 1330.70619,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "High-price location episodes",
+            "duckdb": 117,
+            "spark": 117,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15 median price (USD/MWh)",
+            "duckdb": 38.622685000000004,
+            "spark": 38.622685000000004,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15 P99 price (USD/MWh)",
+            "duckdb": 82.78220699999999,
+            "spark": 82.78220699999999,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "SP15 April 15:00 negative share (%)",
+            "duckdb": 84.16666666666667,
+            "spark": 84.16666666666667,
+            "absolute_difference": 0.0,
+            "passed": true
+          }
+        ],
+        "all_checks_passed": true,
+        "completed_utc": "2026-12-09T03:45:57.580616+00:00"
+      },
+      "source_restore": {
+        "objects": 2954,
+        "all_md5_verified": true,
+        "counts": {
+          "downloaded": 2037,
+          "reused": 917
+        },
+        "completed_utc": "2026-12-09T03:45:34.529221+00:00",
+        "generation_pinned": true
+      },
+      "delivery": {
+        "sha256": "b592009c07030e21779c0a4259811d5e00ddb0306d0cf1069f8812c4c81e8210",
+        "cloud_readback_verified": true,
+        "local_restore_verified": true,
+        "files_verified": 35,
+        "gcs_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/duckdb-20261208-01/duckdb-delivery.zip"
+      },
+      "local_and_cloud_boundary_tests": {
+        "passed": 3,
+        "scope": "Synthetic DST, threshold, episode, interpolation, comparison-failure and spread-direction tests; separate from production data."
+      }
+    },
+    "atlas_import_20261208": {
+      "status": "passed",
+      "database": "electricity_price_intelligence",
+      "collections": {
+        "latest_prices": {
+          "verified_documents": 6,
+          "newer_existing": 0,
+          "inserted": 6,
+          "modified": 0,
+          "repeat_inserted": 0,
+          "repeat_modified": 0,
+          "indexes": [
+            "_id_",
+            "latest_interval",
+            "node_market"
+          ]
+        },
+        "risk_summaries": {
+          "verified_documents": 78,
+          "newer_existing": 0,
+          "inserted": 78,
+          "modified": 0,
+          "repeat_inserted": 0,
+          "repeat_modified": 0,
+          "indexes": [
+            "_id_",
+            "negative_risk",
+            "risk_period"
+          ]
+        },
+        "spike_events": {
+          "verified_documents": 117,
+          "newer_existing": 0,
+          "inserted": 117,
+          "modified": 0,
+          "repeat_inserted": 0,
+          "repeat_modified": 0,
+          "indexes": [
+            "_id_",
+            "episode_identity",
+            "highest_events"
+          ]
+        }
+      },
+      "package_sha256": "a304e6ea0b232b57f9e2d1f18f576fc43ad0c04a6cfcb80c66a62edbf1bbfc35",
+      "source_latest_interval_start_utc": "2026-12-09T00:40:00+00:00",
+      "completed_utc": "2026-12-09T05:04:09.078643+00:00",
+      "server_version": "8.0.40-patch-1d3ae863dea"
+    },
+    "atlas_deployment_20261208": {
+      "status": "passed",
+      "observed_utc": "2026-12-09T04:59:15.941973+00:00",
+      "atlas_project": "Electricity Price Intelligence",
+      "atlas_project_id": "6b18de98cdf65d3bbb829abf",
+      "atlas_cluster": "electricity-price",
+      "tier": "FREE",
+      "provider": "GCP",
+      "region": "us-central1",
+      "hourly_price_usd": 0,
+      "server_version": "8.0.40",
+      "observed_cluster_state": "ACTIVE",
+      "database_user_form": {
+        "username": "epi_publisher",
+        "role": "readWrite",
+        "database": "electricity_price_intelligence",
+        "submitted": true
+      },
+      "network_entry_form": {
+        "cidr": "35.253.131.87/32",
+        "expiration_hours": 6,
+        "submitted": true,
+        "observed_state": "Active",
+        "expires_utc": "2026-12-09T11:02:21Z"
+      },
+      "cloud_shell_package_sha256": "3d0850c1651e13e25b427dbc31013373417078afc33649f2bb28625cbcfc0c8e",
+      "cloud_shell_package_hash_verified": true,
+      "cloud_shell_counts": {
+        "latest_prices": 6,
+        "risk_summaries": 78,
+        "spike_events": 117
+      },
+      "atlas_import_verified": true,
+      "note": "User supplied password via hidden prompt. Credential used only by the import process, not persisted in evidence or code.",
+      "completed_utc": "2026-12-09T05:04:09.078643+00:00",
+      "import_report": "atlas_import_20261208.json",
+      "execution_environment": "GCP Cloud Shell",
+      "atlas_ui_collection_counts": {
+        "latest_prices": 6,
+        "risk_summaries": 78,
+        "spike_events": 117
+      },
+      "delivery_sha256": "418bff5e3b043f867dd05e824ce75e64b776b89295e1c8aa593d30b7f7c8949e",
+      "gcs_delivery_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/atlas-20261208-01/atlas-delivery.zip",
+      "gcs_readback_hash_verified": true,
+      "local_restore_hash_verified": true,
+      "verified_archive_files": 7,
+      "executed_code_matches_repo": true,
+      "source_latest_interval_start_utc": "2026-12-09T00:40:00+00:00",
+      "continuous_atlas_updates_deployed": false
+    },
+    "live_atlas_deployment_20261208": {
+      "status": "deployed_awaiting_atlas_authorization",
+      "observed_utc": "2026-12-09T05:32:13Z",
+      "project": "project-863ccb0d-0f9d-4556-819",
+      "vm": "epi-live-atlas-20261209",
+      "zone": "us-central1-a",
+      "vm_status": "RUNNING",
+      "machine_type": "e2-standard-2",
+      "service_installed": true,
+      "spark_version": "3.5.3",
+      "runtime_state": "auto-restart; secret has no version yet",
+      "stop_utc": "2026-12-12T06:00:00Z",
+      "stop_local": "2026-12-12 00:00 America/Chicago",
+      "termination_action": "STOP",
+      "deadline_timer_observed": true,
+      "atlas_ip_pending": "136.71.163.157/32",
+      "atlas_ip_pending_duration": "1 week (UI offers only 6 hours, 1 day, 1 week)",
+      "secret": "epi-atlas-live-uri",
+      "secret_expiry_utc": "2026-12-12T06:00:00Z",
+      "source_sha256": "a61c38d0f749695a120dae1dfb74e2b6f1d8242050e87473d2cb668b1bcdddd5",
+      "release_sha256": "045ec95c97210d58736212410db29b161aefd7dfca78a3278ead8ff39995d7df",
+      "release_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/code/live-atlas-20261209-01/live-release.zip",
+      "local_regression": {
+        "tests": 24,
+        "passed": true,
+        "spark_version": "4.0.2"
+      },
+      "new_live_atlas_arrivals_verified": false,
+      "note": "VM and deadline confirmed by gcloud describe; bootstrap and systemd timer confirmed by SSH. Pending credential/IP authorization is not live success.",
+      "cloud_runtime_tests": {
+        "passed": true,
+        "tests": 7,
+        "seconds": 25.902,
+        "spark_version": "3.5.3",
+        "evidence_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/live-atlas-20261209-01/cloud-tests.log"
+      }
+    },
+    "live_atlas_fix_20261208": {
+      "status": "fixed_deployed_live_verified",
+      "observed_utc": "2026-12-09T05:46:02Z",
+      "failure": "Spark read.text skips underscore-prefixed _COMMITTED.json and returns no rows; JSON parsing failed after Silver/Gold commit.",
+      "fix": "Read commit and Atlas receipt metadata directly through Hadoop FileSystem; preserve successful batch and existing checkpoint.",
+      "regression": {
+        "local_tests_passed": 24,
+        "cloud_tests_passed": 7,
+        "cloud_test_seconds": 27.597,
+        "cloud_spark_version": "3.5.3",
+        "added_coverage": "Real Spark retry invokes the actual AtlasSink metadata read and receipt replay with MongoDB writes mocked."
+      },
+      "release_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/code/live-atlas-20261209-02/live-release.zip",
+      "release_sha256": "1a9d3fcc7e4a303a37c972f67abee6b50da220cc1a329143e48f38b657073bc5",
+      "files": {
+        "jobs/atlas_live.py": "6f0a3dd6b606ad91e81b26b2a409f101f9574456d49a608650b451c773da357f",
+        "tests/test_atlas_live.py": "c8a35c6f140a8c21f16bc44be3e390f587e1fb2ec981040aadb4bd19986280cf",
+        "scripts/verify_live_atlas.py": "27a68a6ffc9a054e690ac6f540aecca59774976336fe7cc77e18fe0605d49a06"
+      },
+      "lease_recovery": {
+        "at_utc": "2026-12-09T05:46:02.016316+00:00",
+        "checks": [
+          "Only one VM with runtime identity",
+          "Service stopped",
+          "No live_service.py process",
+          "Exclusive OS lock acquired",
+          "Lease owner and object generation checked"
+        ],
+        "action": "Expire abandoned lease with generation precondition and save original lease evidence; retain all checkpoints and data."
+      },
+      "verification": "live_atlas_verification_20261208.json"
+    },
+    "live_atlas_verification_20261208": {
+      "status": "passed",
+      "first_verification_utc": "2026-12-09T05:47:09.443728+00:00",
+      "second_verification_utc": "2026-12-09T05:51:56.036555+00:00",
+      "first_latest_interval": "2026-12-09T05:40:00+00:00",
+      "second_latest_interval": "2026-12-09T05:45:00+00:00",
+      "query_active": true,
+      "query_id": "50ea9067-45ae-4ccd-8f3b-d01e23cf7b44",
+      "verified_batch_count": 3,
+      "batches": [
+        {
+          "latest_verified": 6,
+          "high_price_candidates": 0,
+          "revision_candidates": 144,
+          "status": "passed",
+          "batch_id": 0,
+          "dataset_id": "live-atlas-v1",
+          "input_rows": 144,
+          "max_event_time": "2026-12-09T05:30:00Z",
+          "completed_utc": "2026-12-09T05:46:26.502271+00:00"
+        },
+        {
+          "latest_verified": 6,
+          "high_price_candidates": 0,
+          "revision_candidates": 12,
+          "status": "passed",
+          "batch_id": 1,
+          "dataset_id": "live-atlas-v1",
+          "input_rows": 12,
+          "max_event_time": "2026-12-09T05:40:00Z",
+          "completed_utc": "2026-12-09T05:46:52.426615+00:00"
+        },
+        {
+          "latest_verified": 6,
+          "high_price_candidates": 0,
+          "revision_candidates": 6,
+          "status": "passed",
+          "batch_id": 3,
+          "dataset_id": "live-atlas-v1",
+          "input_rows": 6,
+          "max_event_time": "2026-12-09T05:45:00Z",
+          "completed_utc": "2026-12-09T05:51:44.661378+00:00"
+        }
+      ],
+      "spark_silver_rows": 162,
+      "new_source_arrivals_after_start": 4,
+      "latest_prices_verified": 6,
+      "latest_prices": [
+        {
+          "node_id": "DLAP_PGAE-APND",
+          "lmp_usd_mwh": 64.79467,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        },
+        {
+          "node_id": "DLAP_SCE-APND",
+          "lmp_usd_mwh": 79.87787,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        },
+        {
+          "node_id": "DLAP_SDGE-APND",
+          "lmp_usd_mwh": 60.53839,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        },
+        {
+          "node_id": "TH_NP15_GEN-APND",
+          "lmp_usd_mwh": 62.76037,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        },
+        {
+          "node_id": "TH_SP15_GEN-APND",
+          "lmp_usd_mwh": 65.13496,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        },
+        {
+          "node_id": "TH_ZP26_GEN-APND",
+          "lmp_usd_mwh": 65.71721,
+          "interval_start_utc": "2026-12-09T05:45:00+00:00",
+          "source_batch": 3
+        }
+      ],
+      "live_events_verified": 0,
+      "active_live_events": 0,
+      "historical_risk_documents_unchanged": 78,
+      "historical_events_unchanged": 117,
+      "stop_utc": "2026-12-12T06:00:00Z",
+      "source_evidence_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/live-atlas-20261209-02/live-verification-delivery.zip",
+      "release_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/code/live-atlas-20261209-02/live-release.zip",
+      "release_sha256": "1a9d3fcc7e4a303a37c972f67abee6b50da220cc1a329143e48f38b657073bc5",
+      "limitations": [
+        "No nonzero live high-price event occurred during this observed window; zero equals zero across Spark and Atlas. Positive-event transformation has test coverage, not a claimed observed production insertion.",
+        "Six aggregate locations; cloud Spark local[2] runtime, not all-market distributed stream."
+      ],
+      "restoration": {
+        "status": "passed",
+        "archive_sha256": "7da50aaa3b14cc1708b265e007719d881f14d91a942f817948c0d773fdf56ba5",
+        "manifest_files_verified": 9
+      }
+    },
+    "dashboard_verification_20261209": {
+      "status": "passed",
+      "cloud_comparison": {
+        "status": "passed",
+        "verified_utc": "2026-12-09T06:19:59.610177+00:00",
+        "comparisons": {
+          "latest_prices": 6,
+          "risk_summaries": 78,
+          "historical_events": 117,
+          "live_events": 0
+        },
+        "summary": {
+          "active_live_events_total": 0,
+          "aligned_interval": true,
+          "freshness": "fresh",
+          "high_price_locations": 0,
+          "historical_events_total": 117,
+          "historical_risk_documents": 78,
+          "latest_interval_start_utc": "2026-12-09T06:10:00Z",
+          "live_events_total": 0,
+          "locations_available": 6,
+          "negative_locations": 0,
+          "oldest_interval_start_utc": "2026-12-09T06:10:00Z",
+          "source_age_seconds": 596.574384,
+          "spread_usd_mwh": 7.81241
+        },
+        "read_only_http": true,
+        "secrets_excluded": true,
+        "latest_prices": [
+          {
+            "congestion_usd_mwh": 6.54078,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 61.61308,
+            "loss_usd_mwh": 0.23034,
+            "market_run_id": "RTM",
+            "node_id": "DLAP_PGAE-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          },
+          {
+            "congestion_usd_mwh": 8.8397,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 63.42939,
+            "loss_usd_mwh": -0.25227,
+            "market_run_id": "RTM",
+            "node_id": "DLAP_SCE-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          },
+          {
+            "congestion_usd_mwh": 1.63603,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 55.61698,
+            "loss_usd_mwh": -0.86102,
+            "market_run_id": "RTM",
+            "node_id": "DLAP_SDGE-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          },
+          {
+            "congestion_usd_mwh": 6.24782,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 59.68035,
+            "loss_usd_mwh": -1.40944,
+            "market_run_id": "RTM",
+            "node_id": "TH_NP15_GEN-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          },
+          {
+            "congestion_usd_mwh": 5.51682,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 58.50513,
+            "loss_usd_mwh": -1.85366,
+            "market_run_id": "RTM",
+            "node_id": "TH_SP15_GEN-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          },
+          {
+            "congestion_usd_mwh": 8.12904,
+            "energy_usd_mwh": 35.38196,
+            "ghg_usd_mwh": 19.46,
+            "interval_end_utc": "2026-12-09T06:15:00Z",
+            "interval_start_utc": "2026-12-09T06:10:00Z",
+            "lmp_usd_mwh": 60.45924,
+            "loss_usd_mwh": -2.51176,
+            "market_run_id": "RTM",
+            "node_id": "TH_ZP26_GEN-APND",
+            "observed_at_utc": "2026-12-09T06:16:18.181000Z"
+          }
+        ],
+        "scheduled_stop_utc": "2026-12-12T06:00:00Z"
+      },
+      "cloud_report_sha256": "d63dcd9cf3f03e9fa9bced9f0c367920d205522a9bb662ad8d020992ae03d5b6",
+      "cloud_report_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/dashboard-20261209-01/dashboard-verification.json",
+      "release_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/code/dashboard-20261209-02/dashboard-release.zip",
+      "release_sha256": "0b43d379acce961475f5b6a287d47436e67a387f291f6f2116ca5c70e3a4c5f3",
+      "local_unit_tests_passed": 9,
+      "cloud_unit_tests_passed": 9,
+      "browser_checks": [
+        "Six latest prices rendered from live Atlas API",
+        "Automatic interval advance from 06:10 to 06:15 UTC observed",
+        "Annual population 630720 and full monthly heatmap rendered",
+        "NP15 April filter: 8640 intervals, 18.56% negative, four historical episodes",
+        "Live zero-event view displayed without synthetic writes",
+        "Historical CSV downloaded: 117 records",
+        "Desktop and 390px mobile layout inspected",
+        "No browser console errors observed"
+      ],
+      "access": "Private Cloud Shell authenticated Web Preview through SSH; VM listens only on 127.0.0.1:8080; no new public firewall rule",
+      "preview_url": "https://8080-cs-385789615576-default.cs-us-central1-pits.cloudshell.dev/",
+      "preview_lifetime": "Requires the owner Google sign-in, an active Cloud Shell session and SSH tunnel; URL may change on Cloud Shell restart",
+      "notes": [
+        "Existing Atlas publisher credential is used server-side for reads; no separate database-enforced read-only role created",
+        "Historical episodes and live five-minute intervals are distinct",
+        "Source snapshots and screenshots are time-specific, not permanent live evidence"
+      ],
+      "screenshots": [
+        {
+          "file": "01-market-overview.jpg",
+          "sha256": "16189f860822451ec2dc09bdda14dc3e18c9072b3559beeacc22184165e2bf08"
+        },
+        {
+          "file": "03-historical-events.jpg",
+          "sha256": "79e9bff36b9fe8a261d69225d60288b86335a619ed47940bd64646f9dc6e824b"
+        },
+        {
+          "file": "02-risk-history.jpg",
+          "sha256": "7410000344c01380ad62cb894200e45f9556e67b4aeec0e1cad54ca76e4831bc"
+        }
+      ]
+    },
+    "ai_verification_20261209": {
+      "status": "passed",
+      "case_count": 5,
+      "facts_verified": 17,
+      "validation_sha256": "112111b0172070434886594a697c511126fe012fd20cb60996d56a24622857b5",
+      "archive_sha256": "d01cba950f3defa09a291ba2eb133e1e895e2f333d3916bd55212fc5db5405a9",
+      "restored_manifest_files": 14,
+      "archive_gcs_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/ai-20261209-01/ai-evidence.zip",
+      "unit_tests_passed_local": 16,
+      "unit_tests_passed_cloud": 16,
+      "actual_response_mutations_rejected": 8,
+      "demo": "Private dashboard /assets/ai-explanations.html; fixed historical snapshot"
+    },
+    "ai_evaluation_20261209": {
+      "status": "passed",
+      "evaluated_cases": 5,
+      "facts_verified": 17,
+      "classification_matches": 5,
+      "actual_response_mutations": [
+        {
+          "mutation": "wrong_number",
+          "rejected": true
+        },
+        {
+          "mutation": "wrong_unit",
+          "rejected": true
+        },
+        {
+          "mutation": "wrong_source_same_number",
+          "rejected": true
+        },
+        {
+          "mutation": "wrong_source_hash",
+          "rejected": true
+        },
+        {
+          "mutation": "wrong_scope",
+          "rejected": true
+        },
+        {
+          "mutation": "wrong_period",
+          "rejected": true
+        },
+        {
+          "mutation": "unsupported_classification",
+          "rejected": true
+        },
+        {
+          "mutation": "unsupported_cause",
+          "rejected": true
+        }
+      ],
+      "response_id": "4fcYa7CWNYjN-O4Pg6j8sAo",
+      "model_version": "gemini-3.1-flash-lite",
+      "verified_utc": "2026-12-09T06:40:40.551974+00:00",
+      "scope": "Five fixed historical cases only; not a general hallucination-rate estimate. Numbers use validated rendering, not unrestricted model prose.",
+      "sources_sha256": "c7158e59c2c58e8f3122fdcd8425fb95d61ee972a3786709b40b9cb93d46ca9e",
+      "response_sha256": "4530656e779bd0ff205d026757f011123b972e9d7ff65f61c54ee0a37dc115b0"
+    }
+  },
+  "original_file_sha256": {
+    "cloud_run_20261208": "ac05f3309b83b89b35e1e031cb7b6b439ac9a66a2fc16b36516a989a537e1917",
+    "cloud_flows_20261208": "e572549937b27cb343e211d9a76a228f460548e48e9d13f0310b1cf0fe2e0b28",
+    "notebook_eda_cloud_20261208": "93858d98e7563c032ad58ac9f4a48b1a50db2e2a72da63b25c1552bbc67b9d46",
+    "duckdb_verification_20261208": "589feb4371de3882611cc094d176fe93079b9d682cbb81736cb6251088aafa1d",
+    "atlas_import_20261208": "716bc667f9e331a2860010db7111ed238c8db6ec3cfe9096d1f116a5cf58a27d",
+    "atlas_deployment_20261208": "f0df6fac09bfe922445b9a025b35603b4cadf520c5e6bb5c7300c52a9d3d405a",
+    "live_atlas_deployment_20261208": "2b4ade92361459715540cd11fb94a3e1673e250d150644f6b8fd2c28348cb60a",
+    "live_atlas_fix_20261208": "ff7655ba554942c38375477815c42d906b805723702a90d092878f460e0442c3",
+    "live_atlas_verification_20261208": "30b9c750c8c5134a1935b4ab647bb64e6b61b7001561002203952b868234bd61",
+    "dashboard_verification_20261209": "c1f6102020c52752a6a22c4913869f68b5cbf44f0bc223337d2a16069a474d59",
+    "ai_verification_20261209": "9003ded72c5bd71c0a01462c0feccb77eec15ae599ac956c767caef4e5fc761a",
+    "ai_evaluation_20261209": "1ecece0a70bb5b73b2555eb94be3e02cb3dbf8bfa4231fb565f17df5f9114815"
+  },
+  "public_release_validation": {
+    "date": "2026-12-09",
+    "source_commit": "f6926f3",
+    "public_files": 84,
+    "test_files": 8,
+    "tests_run": 49,
+    "tests_passed": 49,
+    "elapsed_seconds": 17.657,
+    "environment": "Python 3.12, Java 17, local PySpark 4.0.2; no production writes",
+    "checks": [
+      "Python syntax",
+      "relative Markdown links",
+      "credential-pattern scan",
+      "output-free notebook",
+      "unchanged core pipeline source"
+    ],
+    "note": "First attempt lacked JAVA_HOME; second was blocked by the sandbox loopback restriction. The final authorized local run passed all 49 tests."
+  }
+}
