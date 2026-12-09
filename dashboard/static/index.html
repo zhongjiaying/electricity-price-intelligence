@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CAISO Price Intelligence</title>
+  <link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="brand-icon" aria-hidden="true">ϟ</span><span>PRICE<br><b>INTELLIGENCE</b></span></a>
+  <div class="sidebar-label">CALIFORNIA ENERGY</div>
+  <nav aria-label="Dashboard sections">
+    <button class="nav-item active" data-view="overview" aria-current="page"><span aria-hidden="true">▥</span> Market overview</button>
+    <button class="nav-item" data-view="risk"><span aria-hidden="true">◫</span> Risk history</button>
+    <button class="nav-item" data-view="events"><span aria-hidden="true">ϟ</span> High-price events</button>
+  </nav>
+  <div class="sidebar-rule"></div>
+  <label class="sidebar-label" for="location">LOCATION</label>
+  <select id="location"><option value="all">All six locations</option></select>
+  <label class="sidebar-label" for="timezone">DISPLAY TIME ZONE</label>
+  <select id="timezone"><option value="America/Los_Angeles">Pacific time</option><option value="America/Chicago">Chicago time</option><option value="UTC">UTC</option></select>
+  <div class="scope-card"><span class="scope-kicker">THE SCOPE</span><p>3 trading hubs<br>3 load aggregation areas</p><small>CAISO aggregate locations, not individual grid nodes.</small></div>
+  <div class="sidebar-foot"><span>CAISO OASIS</span><small>5-minute real-time prices<br>2025 historical analysis</small></div>
+</aside>
+<main id="main">
+  <header class="topbar"><div class="breadcrumb">Electricity markets <span>/</span> CAISO</div><div class="top-actions"><span id="connection" class="connection" role="status">Connecting to data</span><button id="refresh" class="refresh-button" title="Refresh data" aria-label="Refresh data">↻ <span>Refresh</span></button></div></header>
+  <div id="notice" class="notice" role="status" hidden></div>
+  <section class="page-heading"><div><div class="eyebrow">CAISO PRICE INTELLIGENCE</div><h1 id="page-title">Market overview</h1><p id="page-description">See the latest price signal across California’s hubs and load areas.</p></div><div class="refresh-meta">AUTO REFRESH · 60 SEC<br><span id="fetched">Waiting for first load</span></div></section>
+
+  <section id="overview-view" class="view">
+    <div class="metrics" id="overview-metrics"><article class="metric"><div class="metric-label">Latest interval</div><strong>—</strong></article><article class="metric"><div class="metric-label">Highest price</div><strong>—</strong></article><article class="metric"><div class="metric-label">Location spread</div><strong>—</strong></article><article class="metric"><div class="metric-label">High-price locations</div><strong>—</strong></article></div>
+    <div class="section-caption"><h2>Latest prices</h2><span>USD / MWh · five-minute interval</span></div>
+    <div id="price-cards" class="price-cards"><div class="loading-panel">Loading the latest Atlas observations…</div></div>
+    <div class="overview-grid">
+      <article class="panel"><div class="panel-head"><div><h2>Price by location</h2><p>A snapshot of spatial price differences.</p></div><span class="tag">RTM</span></div><div id="price-chart" class="chart"></div><div class="chart-legend"><span><i class="key normal"></i> $0 to &lt;$200</span><span><i class="key negative"></i> Negative price</span><span><i class="key spike"></i> ≥$200</span></div></article>
+      <article class="panel live-panel"><div class="panel-head"><div><h2>Live high-price watch</h2><p>Threshold: LMP ≥ $200 / MWh</p></div><span class="tag">THIS RUN</span></div><div id="live-watch" class="watch-body"><p>Waiting for live event data…</p></div><button class="text-button" data-view="events">View event records</button></article>
+    </div>
+    <article class="panel components"><div class="panel-head"><div><h2>What makes up the price?</h2><p>Energy + congestion + losses + greenhouse gas cost = total LMP.</p></div><button class="outline-button" id="export-prices">Download CSV</button></div><div class="table-wrap"><table><thead><tr><th>Location</th><th>Energy</th><th>Congestion</th><th>Losses</th><th>GHG</th><th>Total LMP</th></tr></thead><tbody id="component-rows"></tbody></table></div></article>
+  </section>
+
+  <section id="risk-view" class="view" hidden>
+    <div class="view-toolbar"><div class="filter-group"><label for="risk-period">Analysis period</label><select id="risk-period"><option value="2025">Full year 2025</option></select></div><div class="filter-group"><label for="risk-metric">Compare</label><select id="risk-metric"><option value="negative_rate">Negative-price frequency</option><option value="spike_rate">High-price frequency</option><option value="mean_lmp_usd_mwh">Average LMP</option></select></div><button class="outline-button" id="export-risk">Download CSV</button></div>
+    <div class="metrics three" id="risk-metrics"></div>
+    <article class="panel"><div class="panel-head"><div><h2 id="risk-chart-title">Negative-price frequency</h2><p id="risk-chart-description">Share of five-minute intervals with LMP below $0/MWh.</p></div><span class="tag">HISTORICAL · 2025</span></div><div id="risk-chart" class="chart risk-chart"></div></article>
+    <article class="panel"><div class="panel-head"><div><h2>When did negative prices occur?</h2><p>Monthly share of negative-price intervals. Every available interval is included.</p></div><div class="heat-legend"><span>0%</span><i></i><span id="heat-max">—</span></div></div><div id="heatmap" class="heatmap-wrap"></div><p class="panel-note">Months use California’s Pacific operating calendar, including daylight saving time.</p></article>
+    <article class="panel"><div class="panel-head"><div><h2>Risk summary</h2><p>Quantiles come from the selected period, not averages of monthly quantiles.</p></div></div><div class="table-wrap"><table><thead><tr><th>Location</th><th>Intervals</th><th>Average LMP</th><th>Median</th><th>95th percentile</th><th>Negative %</th><th>High-price %</th></tr></thead><tbody id="risk-rows"></tbody></table></div></article>
+  </section>
+
+  <section id="events-view" class="view" hidden>
+    <div class="event-tabs" role="tablist" aria-label="Event dataset"><button role="tab" aria-selected="true" class="selected" data-events="live">Live intervals <span id="live-count">—</span></button><button role="tab" aria-selected="false" data-events="historical">2025 episodes <span id="history-count">—</span></button></div>
+    <div class="event-explainer" id="event-explainer"></div>
+    <div class="view-toolbar"><div class="filter-group" id="event-month-group" hidden><label for="event-month">Month</label><select id="event-month"><option value="all">All months</option></select></div><label class="checkbox-label" id="retracted-control"><input id="include-retracted" type="checkbox"> Include retracted alerts</label><div class="filter-group"><label for="event-sort">Sort by</label><select id="event-sort"><option value="newest">Newest first</option><option value="highest">Highest price first</option><option value="longest">Longest duration first</option></select></div><button class="outline-button" id="export-events">Download CSV</button></div>
+    <article class="panel"><div class="panel-head"><div><h2 id="event-table-title">Live high-price intervals</h2><p id="event-table-description">Real observations only. Threshold: $200/MWh.</p></div><span class="tag" id="event-tag">LIVE</span></div><div id="event-empty" class="event-empty" hidden></div><div class="table-wrap" id="event-table-wrap"><table><thead><tr><th>Location</th><th>Start time</th><th>Duration</th><th>Peak LMP</th><th>Average LMP</th><th>Status</th></tr></thead><tbody id="event-rows"></tbody></table></div><div class="pagination"><span id="event-pagination-text"></span><div><button class="outline-button" id="previous-page" aria-label="Previous page">Previous</button><button class="outline-button" id="next-page" aria-label="Next page">Next</button></div></div></article>
+  </section>
+  <footer><span>Source: CAISO OASIS · Six aggregate locations · Prices in USD/MWh</span><span id="deadline-note">Historical coverage: calendar year 2025</span></footer>
+</main>
+</body></html>
