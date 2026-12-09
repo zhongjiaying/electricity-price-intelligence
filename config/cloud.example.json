@@ -1,0 +1,7 @@
+{
+  "project_id": "YOUR_PROJECT_ID",
+  "region": "us-central1",
+  "cluster_name": "YOUR_EXISTING_CLUSTER",
+  "input_root": "gs://YOUR_BUCKET/electricity-price/bronze/april-2025/raw",
+  "output_root": "gs://YOUR_BUCKET/electricity-price/runs/UNIQUE_RUN_ID"
+}
