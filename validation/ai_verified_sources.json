@@ -1,0 +1,574 @@
+[
+  {
+    "id": "event_np15",
+    "kind": "atlas",
+    "document": {
+      "_id": "history-2025-01:TH_NP15_GEN-APND:2025-04-25T17:05:00+00:00:200",
+      "dataset_id": "history-2025-01",
+      "duration_minutes": {
+        "$numberInt": "55"
+      },
+      "end_utc_exclusive": {
+        "$date": {
+          "$numberLong": "1745604000000"
+        }
+      },
+      "event_type": "historical_spike_episode",
+      "market_run_id": "RTM",
+      "mean_congestion_usd_mwh": {
+        "$numberDouble": "377.4741709090909"
+      },
+      "mean_lmp_usd_mwh": {
+        "$numberDouble": "845.9451963636365"
+      },
+      "node_id": "TH_NP15_GEN-APND",
+      "payload_sha256": "4e00ff40e6c555c4a1e11292442f63bb7b10f6f800d7d765b23467bceda0887b",
+      "peak_lmp_usd_mwh": {
+        "$numberDouble": "1240.4556"
+      },
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "source": {
+        "analysis_sha256": "55c9c52517b3bffa5976d7bacd3974e97f93b912c92f42184334344d123bf9c7",
+        "dataset_id": "history-2025-01",
+        "spark_duckdb_reconciled": true,
+        "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01"
+      },
+      "start_utc": {
+        "$date": {
+          "$numberLong": "1745600700000"
+        }
+      },
+      "threshold_usd_mwh": {
+        "$numberDouble": "200.0"
+      }
+    },
+    "document_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+    "provenance": "Atlas spike_events / history-2025-01:TH_NP15_GEN-APND:2025-04-25T17:05:00+00:00:200"
+  },
+  {
+    "id": "event_zp26",
+    "kind": "atlas",
+    "document": {
+      "_id": "history-2025-01:TH_ZP26_GEN-APND:2025-04-25T17:05:00+00:00:200",
+      "dataset_id": "history-2025-01",
+      "duration_minutes": {
+        "$numberInt": "55"
+      },
+      "end_utc_exclusive": {
+        "$date": {
+          "$numberLong": "1745604000000"
+        }
+      },
+      "event_type": "historical_spike_episode",
+      "market_run_id": "RTM",
+      "mean_congestion_usd_mwh": {
+        "$numberDouble": "455.34354"
+      },
+      "mean_lmp_usd_mwh": {
+        "$numberDouble": "903.0551"
+      },
+      "node_id": "TH_ZP26_GEN-APND",
+      "payload_sha256": "14de6062cd30e419b61fb8d8203a9eaae783a1333d44f768249262486c7b23ea",
+      "peak_lmp_usd_mwh": {
+        "$numberDouble": "1315.0262"
+      },
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "source": {
+        "analysis_sha256": "55c9c52517b3bffa5976d7bacd3974e97f93b912c92f42184334344d123bf9c7",
+        "dataset_id": "history-2025-01",
+        "spark_duckdb_reconciled": true,
+        "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01"
+      },
+      "start_utc": {
+        "$date": {
+          "$numberLong": "1745600700000"
+        }
+      },
+      "threshold_usd_mwh": {
+        "$numberDouble": "200.0"
+      }
+    },
+    "document_sha256": "9e47d8657b3efd6db9bd98a2f1ca03a349877f17f94967c073a0e7c5517b7f98",
+    "provenance": "Atlas spike_events / history-2025-01:TH_ZP26_GEN-APND:2025-04-25T17:05:00+00:00:200"
+  },
+  {
+    "id": "risk_sp15_april",
+    "kind": "atlas",
+    "document": {
+      "_id": "history-2025-01:TH_SP15_GEN-APND:2025-04",
+      "dataset_id": "history-2025-01",
+      "end_utc_exclusive": {
+        "$date": {
+          "$numberLong": "1746082800000"
+        }
+      },
+      "intervals": {
+        "$numberInt": "8640"
+      },
+      "market_run_id": "RTM",
+      "mean_lmp_usd_mwh": {
+        "$numberDouble": "17.11232341435184"
+      },
+      "negative_intervals": {
+        "$numberInt": "2863"
+      },
+      "negative_rate": {
+        "$numberDouble": "0.33136574074074077"
+      },
+      "node_id": "TH_SP15_GEN-APND",
+      "payload_sha256": "ef2ec75ece1b9f9957a90196b9c536b7a4904fb00b02393c20db4a380c9a134b",
+      "period_id": "2025-04",
+      "period_type": "month",
+      "quantiles_usd_mwh": {
+        "p05": {
+          "$numberDouble": "-23.8082885"
+        },
+        "p50": {
+          "$numberDouble": "25.989885"
+        },
+        "p95": {
+          "$numberDouble": "47.073908999999965"
+        }
+      },
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "source": {
+        "analysis_sha256": "55c9c52517b3bffa5976d7bacd3974e97f93b912c92f42184334344d123bf9c7",
+        "dataset_id": "history-2025-01",
+        "spark_duckdb_reconciled": true,
+        "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01"
+      },
+      "spike_intervals": {
+        "$numberInt": "8"
+      },
+      "spike_rate": {
+        "$numberDouble": "0.000925925925925926"
+      },
+      "spike_threshold_usd_mwh": {
+        "$numberDouble": "200.0"
+      },
+      "start_utc": {
+        "$date": {
+          "$numberLong": "1743490800000"
+        }
+      },
+      "timezone": "America/Los_Angeles"
+    },
+    "document_sha256": "e7e0f54ffa9d74cf1102acb873f83bb2f12f35ca9bd9f1c86f63b9bff5772f42",
+    "provenance": "Atlas risk_summaries / history-2025-01:TH_SP15_GEN-APND:2025-04"
+  },
+  {
+    "id": "risk_sp15_year",
+    "kind": "atlas",
+    "document": {
+      "_id": "history-2025-01:TH_SP15_GEN-APND:2025",
+      "dataset_id": "history-2025-01",
+      "end_utc_exclusive": {
+        "$date": {
+          "$numberLong": "1767254400000"
+        }
+      },
+      "intervals": {
+        "$numberInt": "105120"
+      },
+      "market_run_id": "RTM",
+      "mean_lmp_usd_mwh": {
+        "$numberDouble": "31.18987734750761"
+      },
+      "negative_intervals": {
+        "$numberInt": "12184"
+      },
+      "negative_rate": {
+        "$numberDouble": "0.11590563165905632"
+      },
+      "node_id": "TH_SP15_GEN-APND",
+      "payload_sha256": "7e61892b781cb027f15543eec7212505a0d236ddcac114382dbce34476f832b6",
+      "period_id": "2025",
+      "period_type": "year",
+      "quantiles_usd_mwh": {
+        "p01": {
+          "$numberDouble": "-34.43714"
+        },
+        "p05": {
+          "$numberDouble": "-13.803598999999998"
+        },
+        "p25": {
+          "$numberDouble": "19.9391425"
+        },
+        "p50": {
+          "$numberDouble": "35.61282"
+        },
+        "p75": {
+          "$numberDouble": "44.55855999999999"
+        },
+        "p95": {
+          "$numberDouble": "61.67531349999998"
+        },
+        "p99": {
+          "$numberDouble": "79.6217343"
+        }
+      },
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "source": {
+        "analysis_sha256": "55c9c52517b3bffa5976d7bacd3974e97f93b912c92f42184334344d123bf9c7",
+        "dataset_id": "history-2025-01",
+        "spark_duckdb_reconciled": true,
+        "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01"
+      },
+      "spike_intervals": {
+        "$numberInt": "54"
+      },
+      "spike_rate": {
+        "$numberDouble": "0.0005136986301369863"
+      },
+      "spike_threshold_usd_mwh": {
+        "$numberDouble": "200.0"
+      },
+      "start_utc": {
+        "$date": {
+          "$numberLong": "1735718400000"
+        }
+      },
+      "timezone": "America/Los_Angeles"
+    },
+    "document_sha256": "18981e8820b66e825f45569e2e430f8fe0ad28cd5d3b5518070662e7a3627b1d",
+    "provenance": "Atlas risk_summaries / history-2025-01:TH_SP15_GEN-APND:2025"
+  },
+  {
+    "id": "risk_np15_year",
+    "kind": "atlas",
+    "document": {
+      "_id": "history-2025-01:TH_NP15_GEN-APND:2025",
+      "dataset_id": "history-2025-01",
+      "end_utc_exclusive": {
+        "$date": {
+          "$numberLong": "1767254400000"
+        }
+      },
+      "intervals": {
+        "$numberInt": "105120"
+      },
+      "market_run_id": "RTM",
+      "mean_lmp_usd_mwh": {
+        "$numberDouble": "37.263364460996954"
+      },
+      "negative_intervals": {
+        "$numberInt": "5400"
+      },
+      "negative_rate": {
+        "$numberDouble": "0.05136986301369863"
+      },
+      "node_id": "TH_NP15_GEN-APND",
+      "payload_sha256": "5c193509d964bbf80ff6ae5550a1d0aa182e3c0ba37e1559a3c4b0e27d3da583",
+      "period_id": "2025",
+      "period_type": "year",
+      "quantiles_usd_mwh": {
+        "p01": {
+          "$numberDouble": "-27.832628299999996"
+        },
+        "p05": {
+          "$numberDouble": "-0.20747549999999845"
+        },
+        "p25": {
+          "$numberDouble": "28.7636925"
+        },
+        "p50": {
+          "$numberDouble": "38.622685000000004"
+        },
+        "p75": {
+          "$numberDouble": "47.481117499999996"
+        },
+        "p95": {
+          "$numberDouble": "64.80006399999995"
+        },
+        "p99": {
+          "$numberDouble": "82.78220699999999"
+        }
+      },
+      "schema_version": {
+        "$numberInt": "1"
+      },
+      "source": {
+        "analysis_sha256": "55c9c52517b3bffa5976d7bacd3974e97f93b912c92f42184334344d123bf9c7",
+        "dataset_id": "history-2025-01",
+        "spark_duckdb_reconciled": true,
+        "uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01"
+      },
+      "spike_intervals": {
+        "$numberInt": "102"
+      },
+      "spike_rate": {
+        "$numberDouble": "0.0009703196347031963"
+      },
+      "spike_threshold_usd_mwh": {
+        "$numberDouble": "200.0"
+      },
+      "start_utc": {
+        "$date": {
+          "$numberLong": "1735718400000"
+        }
+      },
+      "timezone": "America/Los_Angeles"
+    },
+    "document_sha256": "259b78ea5beed628f3fcd499c09e4ddcd5af99401aef187ebb9c2ec54a8f1715",
+    "provenance": "Atlas risk_summaries / history-2025-01:TH_NP15_GEN-APND:2025"
+  },
+  {
+    "id": "duckdb",
+    "kind": "verification",
+    "document": {
+      "verification": {
+        "status": "passed",
+        "started_utc": "2026-12-09T03:45:45.158491+00:00",
+        "duckdb_version": "1.4.3",
+        "python_version": "3.12.3",
+        "execution_environment": "gcp-cloud-shell",
+        "source_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/runs/history-2025-01",
+        "year": 2025,
+        "scope": "Six aggregate locations; independent analytics over shared Spark Silver snapshot.",
+        "tolerance": {
+          "absolute": 1e-08,
+          "relative": 1e-10,
+          "counts_keys_dates": "exact"
+        },
+        "checks": [
+          {
+            "name": "01_monthly_risk",
+            "passed": true,
+            "duckdb_rows": 72,
+            "spark_rows": 72,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 360,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.2789769243681803e-13,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "02_hourly_negative",
+            "passed": true,
+            "duckdb_rows": 1008,
+            "spark_rows": 1008,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 4032,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 5.684341886080802e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "03_spatial_divergence",
+            "passed": true,
+            "duckdb_rows": 100,
+            "spark_rows": 100,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 400,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": [],
+            "all_intervals_computed": 105120,
+            "top100_cutoff": 201.83126,
+            "missing_strictly_above_cutoff": 0,
+            "note": "All reference keys checked; ties at cutoff may be selected in any order."
+          },
+          {
+            "name": "04_spike_episodes",
+            "passed": true,
+            "duckdb_rows": 117,
+            "spark_rows": 117,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 702,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "05_hub_spreads",
+            "passed": true,
+            "duckdb_rows": 365,
+            "spark_rows": 365,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 2555,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.4210854715202004e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "06_price_quantiles",
+            "passed": true,
+            "duckdb_rows": 6,
+            "spark_rows": 6,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 60,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 0.0,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          },
+          {
+            "name": "07_month_hour_negative",
+            "passed": true,
+            "duckdb_rows": 1728,
+            "spark_rows": 1728,
+            "missing_keys": 0,
+            "extra_keys": 0,
+            "compared_values": 3456,
+            "mismatched_values": 0,
+            "max_absolute_numeric_difference": 1.4210854715202004e-14,
+            "difference_examples": [],
+            "missing_examples": [],
+            "extra_examples": []
+          }
+        ],
+        "timings_seconds": {
+          "01_monthly_risk": 0.929104,
+          "02_hourly_negative": 0.908842,
+          "03_spatial_divergence": 1.077964,
+          "04_spike_episodes": 0.561741,
+          "05_hub_spreads": 1.269658,
+          "06_price_quantiles": 0.575985,
+          "07_month_hour_negative": 0.86954
+        },
+        "source_hashes": {
+          "01_monthly_risk.sql": "2dbb59aa1a9dafda8fc6e204f4b9fdf190e9007aa33524c221593850bc2abb89",
+          "02_hourly_negative.sql": "7faed08ad0e1a06634beb2772ab59c98004a61d2483778831b8691896c884dbf",
+          "03_spatial_divergence.sql": "c4ca421ecca2c02be5cfec070cf9b2e1160f5b096131d6d6b0550234ac04b2bd",
+          "04_spike_episodes.sql": "72a4a71484ecdc334745512643707f346f5ef83e988c4f58e394065059afecbe",
+          "05_hub_spreads.sql": "0fce05345fffc8590c9c14a90eb5744aacc9e238da3e95749157696f73d9689f",
+          "06_price_quantiles.sql": "621b82e32bb866669999825dd375574523af7b21a60a0823bceaffe830b5eec4",
+          "07_month_hour_negative.sql": "9c87582c8a36f29c921b18620d089a26a06b514f94b8d312f1770d9f8e4ec414"
+        },
+        "runner_sha256": "909f11c83d5549c20d91b1482f8bf73d81568a38fc8f9a3fc5461e5fdd168856",
+        "spark_baseline": {
+          "history_application_id": "application_1796776277499_0002",
+          "eda_application_id": "application_1796780538778_0001",
+          "spark_version": "3.5.3"
+        },
+        "input_files": 2953,
+        "input_bytes": 82970903,
+        "quality": {
+          "rows": 630720,
+          "expected_rows": 630720,
+          "duplicate_primary_keys": 0,
+          "invalid_rows": 0,
+          "out_of_year_rows": 0,
+          "calendar_mismatches": 0,
+          "per_node_counts": {
+            "DLAP_SCE-APND": 105120,
+            "TH_SP15_GEN-APND": 105120,
+            "TH_ZP26_GEN-APND": 105120,
+            "DLAP_PGAE-APND": 105120,
+            "DLAP_SDGE-APND": 105120,
+            "TH_NP15_GEN-APND": 105120
+          },
+          "passed": true
+        },
+        "key_metrics": [
+          {
+            "metric": "SP15 April negative share (%)",
+            "duckdb": 33.136574074074076,
+            "spark": 33.136574074074076,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15-SP15 April 25 max absolute spread (USD/MWh)",
+            "duckdb": 1256.13559,
+            "spark": 1256.13559,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15-SP15 April 25 mean spread (USD/MWh)",
+            "duckdb": 56.10801020833334,
+            "spark": 56.10801020833333,
+            "absolute_difference": 7.105427357601002e-15,
+            "passed": true
+          },
+          {
+            "metric": "Largest six-location spread (USD/MWh)",
+            "duckdb": 1330.70619,
+            "spark": 1330.70619,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "High-price location episodes",
+            "duckdb": 117,
+            "spark": 117,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15 median price (USD/MWh)",
+            "duckdb": 38.622685000000004,
+            "spark": 38.622685000000004,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "NP15 P99 price (USD/MWh)",
+            "duckdb": 82.78220699999999,
+            "spark": 82.78220699999999,
+            "absolute_difference": 0.0,
+            "passed": true
+          },
+          {
+            "metric": "SP15 April 15:00 negative share (%)",
+            "duckdb": 84.16666666666667,
+            "spark": 84.16666666666667,
+            "absolute_difference": 0.0,
+            "passed": true
+          }
+        ],
+        "all_checks_passed": true,
+        "completed_utc": "2026-12-09T03:45:57.580616+00:00"
+      },
+      "source_restore": {
+        "objects": 2954,
+        "all_md5_verified": true,
+        "counts": {
+          "downloaded": 2037,
+          "reused": 917
+        },
+        "completed_utc": "2026-12-09T03:45:34.529221+00:00",
+        "generation_pinned": true
+      },
+      "delivery": {
+        "sha256": "b592009c07030e21779c0a4259811d5e00ddb0306d0cf1069f8812c4c81e8210",
+        "cloud_readback_verified": true,
+        "local_restore_verified": true,
+        "files_verified": 35,
+        "gcs_uri": "gs://project-863ccb0d-0f9d-4556-819-adsp32030/electricity-price/verification/duckdb-20261208-01/duckdb-delivery.zip"
+      },
+      "local_and_cloud_boundary_tests": {
+        "passed": 3,
+        "scope": "Synthetic DST, threshold, episode, interpolation, comparison-failure and spread-direction tests; separate from production data."
+      }
+    },
+    "document_sha256": "f6b4f765eeb430e971a111dd0d9e40bbc8ceeb73137a5fa3a1277a98bc6c1e49",
+    "provenance": "validation/duckdb_verification_20261208.json"
+  }
+]
