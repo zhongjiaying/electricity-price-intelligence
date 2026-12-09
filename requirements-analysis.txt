@@ -1,0 +1,4 @@
+# Optional legacy/local chart dependencies. Batch cloud ETL does not need these.
+pandas==2.2.3
+pyarrow==19.0.1
+matplotlib==3.10.1

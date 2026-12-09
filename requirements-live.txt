@@ -1,0 +1,6 @@
+pyspark==3.5.3
+duckdb==1.4.3
+pymongo==4.10.1
+dnspython==2.9.2
+google-cloud-storage>=3.0,<4
+google-cloud-secret-manager>=2.20,<3

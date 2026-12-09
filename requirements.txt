@@ -1,0 +1,3 @@
+# Local baseline environment. Dataproc uses its installed Spark; do not pip-install
+# this file over a managed cluster runtime.
+pyspark==4.0.2

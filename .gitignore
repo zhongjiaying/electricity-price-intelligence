@@ -1,0 +1,38 @@
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+config/runtime.json
+config/cloud.local.json
+# Downloaded data, computed outputs and local runtimes
+data/
+.venv/
+.runtime/
+work/
+logs/
+dist/
+submission/
+reports/
+charts/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.sparkStaging/
+spark-warehouse/
+artifacts/
+
+# Optional DuckDB environment and local database files
+.venv-duckdb/
+*.duckdb
+*.duckdb.wal
+
+# Atlas runtime (credentials must never be committed)
+.venv-atlas/
+config/atlas.local.json
+
+.venv-ai/
