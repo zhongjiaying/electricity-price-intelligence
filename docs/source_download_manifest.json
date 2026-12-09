@@ -1,0 +1,75 @@
+{
+  "generated_utc": "2026-11-16T01:00:49.544274+00:00",
+  "files": [
+    {
+      "path": "data/raw/eia/EIA930_BALANCE_2025_Jan_Jun.csv",
+      "source_url": "https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv",
+      "bytes": 47565054,
+      "sha256": "fac4bb991dfa1dab3b4b35300ccab54ac99be13a40ce91954db8ddafb2816242",
+      "checked_utc": "2026-11-16T00:58:55.317583+00:00",
+      "file_mtime_utc": "2026-11-16T00:57:05.002326+00:00",
+      "status": "validated_existing_file",
+      "http_status_this_run": null
+    },
+    {
+      "path": "data/raw/caiso/discovery_20250401T0700Z.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250401T07%3A00-0000&enddatetime=20250401T08%3A00-0000&version=2&resultformat=6&market_run_id=RTM&grp_type=ALL",
+      "bytes": 9652434,
+      "sha256": "5f52aae30ecdc7349e482df628e09ea00a0d25632160bc0452b58b904ca3743a",
+      "checked_utc": "2026-11-16T00:58:55.354791+00:00",
+      "file_mtime_utc": "2026-11-16T00:57:36.988445+00:00",
+      "status": "validated_existing_file",
+      "http_status_this_run": null
+    },
+    {
+      "path": "data/raw/caiso/california_6_aggregate_20250401_20250408.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250401T07%3A00-0000&enddatetime=20250408T07%3A00-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+      "bytes": 726921,
+      "sha256": "a0bf4356bb50e7650a664ea405510b1c29a607f46e3b4fb70650de784ea86008",
+      "checked_utc": "2026-11-16T00:59:15.642249+00:00",
+      "file_mtime_utc": "2026-11-16T00:59:15.623780+00:00",
+      "status": "downloaded",
+      "http_status_this_run": "200"
+    },
+    {
+      "path": "data/raw/caiso/california_6_aggregate_20250408_20250415.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250408T07%3A00-0000&enddatetime=20250415T07%3A00-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+      "bytes": 714542,
+      "sha256": "5e50c67c9ab1a7fb07e95388a48a8f5fbed9396d78482077c05b0bf795908dcf",
+      "checked_utc": "2026-11-16T00:59:42.692547+00:00",
+      "file_mtime_utc": "2026-11-16T00:59:42.671253+00:00",
+      "status": "downloaded",
+      "http_status_this_run": "200"
+    },
+    {
+      "path": "data/raw/caiso/california_6_aggregate_20250415_20250422.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250415T07%3A00-0000&enddatetime=20250422T07%3A00-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+      "bytes": 714504,
+      "sha256": "8316afff836c2dd7616be5a0341456fcd27aa2b95ea3bcd6e9fc15dd8a5f89f5",
+      "checked_utc": "2026-11-16T01:00:09.651855+00:00",
+      "file_mtime_utc": "2026-11-16T01:00:09.632601+00:00",
+      "status": "downloaded",
+      "http_status_this_run": "200"
+    },
+    {
+      "path": "data/raw/caiso/california_6_aggregate_20250422_20250429.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250422T07%3A00-0000&enddatetime=20250429T07%3A00-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+      "bytes": 719579,
+      "sha256": "c3557482fc8cac27cdf426eb6d216abbd35055f8b452dd93d03f5042e1e302ac",
+      "checked_utc": "2026-11-16T01:00:37.574907+00:00",
+      "file_mtime_utc": "2026-11-16T01:00:37.567198+00:00",
+      "status": "downloaded",
+      "http_status_this_run": "200"
+    },
+    {
+      "path": "data/raw/caiso/california_6_aggregate_20250429_20250501.zip",
+      "source_url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_INTVL_LMP&startdatetime=20250429T07%3A00-0000&enddatetime=20250501T07%3A00-0000&version=2&resultformat=6&market_run_id=RTM&node=TH_NP15_GEN-APND%2CTH_SP15_GEN-APND%2CTH_ZP26_GEN-APND%2CDLAP_PGAE-APND%2CDLAP_SCE-APND%2CDLAP_SDGE-APND",
+      "bytes": 204539,
+      "sha256": "c6554f5256adb6d7aee1f05eb279fb1e92e7f5a03cb557adfd983c3487eeebf6",
+      "checked_utc": "2026-11-16T01:00:49.544017+00:00",
+      "file_mtime_utc": "2026-11-16T01:00:49.532123+00:00",
+      "status": "downloaded",
+      "http_status_this_run": "200"
+    }
+  ]
+}
