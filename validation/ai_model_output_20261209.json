@@ -1,0 +1,221 @@
+{
+  "packet_sha256": "dd2cc12d2bc6f2a1ab6f039c8eaabaa70258fa5ba73daa2defdec45555c5588c",
+  "explanations": [
+    {
+      "case_id": "event_np15",
+      "scope": {
+        "node_id": "TH_NP15_GEN-APND",
+        "start_utc": "2025-04-25T17:05:00",
+        "end_utc_exclusive": "2025-04-25T18:00:00",
+        "event_type": "historical_spike_episode"
+      },
+      "classification": "EXTREME_EPISODE",
+      "facts": [
+        {
+          "fact_id": "peak",
+          "label": "Episode peak LMP",
+          "value": "1240.46",
+          "unit": "USD/MWh",
+          "source_id": "event_np15",
+          "source_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+          "source_pointer": "/peak_lmp_usd_mwh"
+        },
+        {
+          "fact_id": "mean",
+          "label": "Episode mean LMP",
+          "value": "845.95",
+          "unit": "USD/MWh",
+          "source_id": "event_np15",
+          "source_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+          "source_pointer": "/mean_lmp_usd_mwh"
+        },
+        {
+          "fact_id": "duration",
+          "label": "Episode duration",
+          "value": "55",
+          "unit": "minutes",
+          "source_id": "event_np15",
+          "source_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+          "source_pointer": "/duration_minutes"
+        },
+        {
+          "fact_id": "threshold",
+          "label": "High-price threshold",
+          "value": "200.00",
+          "unit": "USD/MWh",
+          "source_id": "event_np15",
+          "source_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+          "source_pointer": "/threshold_usd_mwh"
+        }
+      ],
+      "limitation": "Six aggregate locations; historical descriptive analysis; no physical-cause attribution, forecast, or profit claim."
+    },
+    {
+      "case_id": "event_zp26",
+      "scope": {
+        "node_id": "TH_ZP26_GEN-APND",
+        "start_utc": "2025-04-25T17:05:00",
+        "end_utc_exclusive": "2025-04-25T18:00:00",
+        "event_type": "historical_spike_episode"
+      },
+      "classification": "EXTREME_EPISODE",
+      "facts": [
+        {
+          "fact_id": "peak",
+          "label": "Episode peak LMP",
+          "value": "1315.03",
+          "unit": "USD/MWh",
+          "source_id": "event_zp26",
+          "source_sha256": "9e47d8657b3efd6db9bd98a2f1ca03a349877f17f94967c073a0e7c5517b7f98",
+          "source_pointer": "/peak_lmp_usd_mwh"
+        },
+        {
+          "fact_id": "mean",
+          "label": "Episode mean LMP",
+          "value": "903.06",
+          "unit": "USD/MWh",
+          "source_id": "event_zp26",
+          "source_sha256": "9e47d8657b3efd6db9bd98a2f1ca03a349877f17f94967c073a0e7c5517b7f98",
+          "source_pointer": "/mean_lmp_usd_mwh"
+        },
+        {
+          "fact_id": "duration",
+          "label": "Episode duration",
+          "value": "55",
+          "unit": "minutes",
+          "source_id": "event_zp26",
+          "source_sha256": "9e47d8657b3efd6db9bd98a2f1ca03a349877f17f94967c073a0e7c5517b7f98",
+          "source_pointer": "/duration_minutes"
+        },
+        {
+          "fact_id": "threshold",
+          "label": "High-price threshold",
+          "value": "200.00",
+          "unit": "USD/MWh",
+          "source_id": "event_zp26",
+          "source_sha256": "9e47d8657b3efd6db9bd98a2f1ca03a349877f17f94967c073a0e7c5517b7f98",
+          "source_pointer": "/threshold_usd_mwh"
+        }
+      ],
+      "limitation": "Six aggregate locations; historical descriptive analysis; no physical-cause attribution, forecast, or profit claim."
+    },
+    {
+      "case_id": "negative_sp15_april",
+      "scope": {
+        "node_id": "TH_SP15_GEN-APND",
+        "period_id": "2025-04",
+        "baseline_period_id": "2025",
+        "timezone": "America/Los_Angeles"
+      },
+      "classification": "NEGATIVE_PATTERN",
+      "facts": [
+        {
+          "fact_id": "monthly_rate",
+          "label": "April negative-price frequency",
+          "value": "33.14",
+          "unit": "percent",
+          "source_id": "risk_sp15_april",
+          "source_sha256": "e7e0f54ffa9d74cf1102acb873f83bb2f12f35ca9bd9f1c86f63b9bff5772f42",
+          "source_pointer": "/negative_rate * 100"
+        },
+        {
+          "fact_id": "annual_rate",
+          "label": "Annual negative-price frequency",
+          "value": "11.59",
+          "unit": "percent",
+          "source_id": "risk_sp15_year",
+          "source_sha256": "18981e8820b66e825f45569e2e430f8fe0ad28cd5d3b5518070662e7a3627b1d",
+          "source_pointer": "/negative_rate * 100"
+        },
+        {
+          "fact_id": "intervals",
+          "label": "April five-minute observations",
+          "value": "8640",
+          "unit": "observations",
+          "source_id": "risk_sp15_april",
+          "source_sha256": "e7e0f54ffa9d74cf1102acb873f83bb2f12f35ca9bd9f1c86f63b9bff5772f42",
+          "source_pointer": "/intervals"
+        },
+        {
+          "fact_id": "negative_intervals",
+          "label": "April negative-price observations",
+          "value": "2863",
+          "unit": "observations",
+          "source_id": "risk_sp15_april",
+          "source_sha256": "e7e0f54ffa9d74cf1102acb873f83bb2f12f35ca9bd9f1c86f63b9bff5772f42",
+          "source_pointer": "/negative_intervals"
+        }
+      ],
+      "limitation": "Six aggregate locations; historical descriptive analysis; no physical-cause attribution, forecast, or profit claim."
+    },
+    {
+      "case_id": "spread_april25",
+      "scope": {
+        "node_pair": "NP15 minus SP15",
+        "operating_date_pacific": "2025-04-25",
+        "timezone": "America/Los_Angeles"
+      },
+      "classification": "SPATIAL_DIVERGENCE",
+      "facts": [
+        {
+          "fact_id": "max_absolute_spread",
+          "label": "Maximum absolute five-minute spread",
+          "value": "1256.14",
+          "unit": "USD/MWh",
+          "source_id": "duckdb",
+          "source_sha256": "f6b4f765eeb430e971a111dd0d9e40bbc8ceeb73137a5fa3a1277a98bc6c1e49",
+          "source_pointer": "NP15-SP15 April 25 max absolute spread (USD/MWh)"
+        },
+        {
+          "fact_id": "mean_spread",
+          "label": "Daily mean signed spread",
+          "value": "56.11",
+          "unit": "USD/MWh",
+          "source_id": "duckdb",
+          "source_sha256": "f6b4f765eeb430e971a111dd0d9e40bbc8ceeb73137a5fa3a1277a98bc6c1e49",
+          "source_pointer": "NP15-SP15 April 25 mean spread (USD/MWh)"
+        }
+      ],
+      "limitation": "Six aggregate locations; historical descriptive analysis; no physical-cause attribution, forecast, or profit claim."
+    },
+    {
+      "case_id": "tail_np15_year",
+      "scope": {
+        "node_id": "TH_NP15_GEN-APND",
+        "period_id": "2025",
+        "timezone": "America/Los_Angeles"
+      },
+      "classification": "LONG_UPPER_TAIL",
+      "facts": [
+        {
+          "fact_id": "median",
+          "label": "Annual median LMP",
+          "value": "38.62",
+          "unit": "USD/MWh",
+          "source_id": "risk_np15_year",
+          "source_sha256": "259b78ea5beed628f3fcd499c09e4ddcd5af99401aef187ebb9c2ec54a8f1715",
+          "source_pointer": "/quantiles_usd_mwh/p50"
+        },
+        {
+          "fact_id": "p99",
+          "label": "Annual P99 LMP",
+          "value": "82.78",
+          "unit": "USD/MWh",
+          "source_id": "risk_np15_year",
+          "source_sha256": "259b78ea5beed628f3fcd499c09e4ddcd5af99401aef187ebb9c2ec54a8f1715",
+          "source_pointer": "/quantiles_usd_mwh/p99"
+        },
+        {
+          "fact_id": "episode_peak",
+          "label": "Selected historical episode peak LMP",
+          "value": "1240.46",
+          "unit": "USD/MWh",
+          "source_id": "event_np15",
+          "source_sha256": "d480864e09c5c58419367432101c6ea90284db51ff871a5eaf81f53dbfb7fbf2",
+          "source_pointer": "/peak_lmp_usd_mwh"
+        }
+      ],
+      "limitation": "Six aggregate locations; historical descriptive analysis; no physical-cause attribution, forecast, or profit claim."
+    }
+  ]
+}
